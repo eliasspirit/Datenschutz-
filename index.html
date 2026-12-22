@@ -1,1432 +1,422 @@
-
 <!DOCTYPE html>
 <html lang="de" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Datenschutzerklärung von ELIAS SPIRIT auf Deutsch und Arabisch.">
-<meta name="theme-color" content="#090909">
-<title>Datenschutz | ELIAS SPIRIT</title>
-
+<meta name="description" content="Datenschutzerklärung von ELIAS SPIRIT: welche Daten beim Besuch dieser Website verarbeitet werden, warum, durch wen und welche Rechte du hast. Deutsch und Arabisch.">
+<meta name="theme-color" content="#0a0a0a">
+<title>Datenschutzerklärung | ELIAS SPIRIT</title>
 <style>
-:root {
-  --gold:#d8b66a;
-  --gold-light:#f1d99c;
-  --bg:#090909;
-  --panel:#151515;
-  --text:#eee9df;
-  --muted:#b9b1a2;
-  --line:#5b4827;
-}
-
-* {
-  box-sizing:border-box;
-}
-
-html {
-  scroll-behavior:smooth;
-}
-
-body {
-  margin:0;
-  background:
-    radial-gradient(ellipse at top,#292116 0%,#111 36%,#070707 75%);
-  color:var(--text);
-  font-family:Georgia,"Times New Roman",serif;
-  line-height:1.75;
-}
-
-header {
-  text-align:center;
-  padding:35px 18px 22px;
-  border-bottom:1px solid var(--line);
-  background:rgba(0,0,0,.78);
-}
-
-.brand {
-  color:var(--gold-light);
-  font-size:clamp(28px,5vw,43px);
-  letter-spacing:5px;
-  margin:0;
-  text-shadow:0 0 15px rgba(216,182,106,.2);
-}
-
-.subtitle {
-  color:var(--muted);
-  letter-spacing:2px;
-  font-size:12px;
-  margin-top:5px;
-}
-
-.flag {
-  font-size:27px;
-  margin-top:12px;
-}
-
-.controls {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:10px;
-  margin:20px auto 0;
-}
-
-button {
-  background:#17130d;
-  color:var(--gold-light);
-  border:1px solid var(--gold);
-  border-radius:25px;
-  padding:10px 22px;
-  cursor:pointer;
-  font-size:14px;
-  transition:background .2s,transform .2s;
-}
-
-button:hover,
-button:focus {
-  background:#332719;
-  outline:2px solid var(--gold-light);
-  outline-offset:2px;
-}
-
-button:active {
-  transform:scale(.97);
-}
-
-main {
-  width:min(940px,92%);
-  margin:35px auto 60px;
-}
-
-.intro {
-  text-align:center;
-  color:var(--muted);
-  margin:0 auto 30px;
-  max-width:760px;
-}
-
-h2 {
-  color:var(--gold-light);
-  font-size:21px;
-  font-weight:normal;
-  border-bottom:1px solid var(--line);
-  padding-bottom:8px;
-  margin-top:0;
-}
-
-section {
-  background:linear-gradient(145deg,rgba(30,26,20,.96),rgba(15,15,15,.97));
-  border:1px solid var(--line);
-  border-radius:13px;
-  padding:24px;
-  margin:20px 0;
-  box-shadow:0 8px 24px rgba(0,0,0,.24);
-}
-
-p {
-  margin:9px 0;
-}
-
-ul {
-  padding-left:22px;
-}
-
-li {
-  margin:5px 0;
-}
-
-a {
-  color:var(--gold-light);
-  overflow-wrap:anywhere;
-}
-
-a:hover {
-  color:white;
-}
-
-.small {
-  font-size:13px;
-  color:var(--muted);
-}
-
-.notice {
-  border-left:3px solid var(--gold);
-  padding:12px 16px;
-  background:#211b11;
-  color:#eee2c9;
-  margin:15px 0;
-}
-
-.arabic {
-  direction:rtl;
-  text-align:right;
-  font-family:Tahoma,Arial,sans-serif;
-  line-height:2;
-}
-
-.arabic ul {
-  padding-right:22px;
-  padding-left:0;
-}
-
-.arabic section {
-  text-align:right;
-}
-
-[hidden] {
-  display:none !important;
-}
-
-footer {
-  text-align:center;
-  padding:30px 15px 45px;
-  border-top:1px solid var(--line);
-  color:var(--gold-light);
-}
-
-footer p {
-  margin:7px;
-}
-
-footer .arabic {
-  text-align:center;
-}
-
-@media(max-width:600px) {
-  section {
-    padding:17px;
-  }
-
-  h2 {
-    font-size:19px;
-  }
-
-  main {
-    width:94%;
-  }
-
-  .brand {
-    letter-spacing:3px;
-  }
-}
-
-@media print {
-  body {
-    background:white;
-    color:#111;
-  }
-
-  section {
-    background:white;
-    border:1px solid #999;
-    box-shadow:none;
-  }
-
-  h2,
-  footer,
-  .brand {
-    color:#333;
-  }
-
-  .controls {
-    display:none;
-  }
-
-  a {
-    color:#111;
-  }
-}
+:root{--gold:#d8b66a;--gold-l:#f1d99c;--bg:#0a0a0a;--panel:#121110;--text:#eee9df;--muted:#b6ae9f;--line:#4a3b20}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#241d13 0%,#121010 42%,#070707 100%) fixed;color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.75;font-size:17px}
+a{color:var(--gold-l);text-decoration:underline;text-decoration-color:rgba(216,182,106,.45);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;top:-80px;inset-inline-start:8px;background:var(--gold);color:#111;padding:10px 16px;z-index:99;transition:top .15s}
+.skip:focus{top:8px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,7,7,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:900px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.brand{font-size:19px;letter-spacing:4px;color:var(--gold-l);margin:0;font-weight:400}
+.brand span{display:block;font-size:9px;letter-spacing:2.4px;color:var(--muted);margin-top:3px}
+nav.top{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav.top a,nav.top button{font:inherit;font-size:13px;letter-spacing:.6px;background:#14110c;color:var(--gold-l);border:1px solid var(--line);border-radius:20px;padding:7px 15px;cursor:pointer;text-decoration:none}
+nav.top a:hover,nav.top button:hover{border-color:var(--gold);color:#fff}
+.langsw{display:flex;gap:6px}
+.langsw button[aria-pressed="true"]{background:var(--gold);color:#141008;border-color:var(--gold);font-weight:700}
+main{max-width:760px;margin:0 auto;padding:44px 20px 70px}
+.kicker{letter-spacing:5px;font-size:11px;color:var(--gold);margin:0 0 10px;text-transform:uppercase}
+h1{font-size:clamp(27px,5vw,40px);line-height:1.2;margin:0 0 14px;color:#f6ecd6;font-weight:400}
+.stand{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:5px 14px;margin-bottom:22px;letter-spacing:.5px}
+.lead{font-size:18px;color:#e7e0d2;border-left:2px solid var(--gold);padding-left:16px;margin:0 0 34px}
+[dir="rtl"] .lead{border-left:0;border-right:2px solid var(--gold);padding-left:0;padding-right:16px}
+.toc{border:1px solid var(--line);background:rgba(20,17,12,.6);border-radius:4px;padding:20px 22px;margin:0 0 42px}
+.toc h2{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin:0 0 12px;font-weight:400}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:7px 28px}
+@media(max-width:640px){.toc ol{grid-template-columns:1fr}}
+.toc li{margin:0;font-size:15px;display:flex;gap:9px;align-items:baseline}
+.toc .n{color:var(--gold);font-size:12.5px;min-width:1.5em;text-align:end;flex:0 0 auto}
+.toc .n::after{content:'.'}
+.toc a{color:#e6dcc6;text-decoration:none}
+.toc a:hover{color:var(--gold-l);text-decoration:underline}
+section{margin:0 0 34px;scroll-margin-top:96px}
+h2{font-size:20px;color:var(--gold-l);margin:0 0 12px;font-weight:400;letter-spacing:.3px;padding-bottom:8px;border-bottom:1px solid rgba(216,182,106,.22)}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-inline-start:22px}
+li{margin:0 0 7px}
+address{font-style:normal;background:rgba(20,17,12,.55);border:1px solid var(--line);border-radius:4px;padding:14px 18px;margin:0 0 16px;line-height:1.6;font-size:15.5px}
+strong{color:#fff;font-weight:600}
+em{color:var(--muted)}
+footer{border-top:1px solid var(--line);background:rgba(0,0,0,.4);padding:30px 20px 46px;text-align:center;color:var(--muted);font-size:13.5px}
+footer p{margin:0 0 8px}
+footer strong{color:var(--gold-l);letter-spacing:3px;font-weight:400}
+footer nav{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+[hidden]{display:none!important}
+[dir="rtl"] body,[dir="rtl"]{font-family:"Segoe UI","Noto Naskh Arabic","Traditional Arabic",Tahoma,serif}
+[dir="rtl"] ul{padding-inline-start:22px}
+@media print{body{background:#fff;color:#000;font-size:11pt}header,footer nav,.toc{display:none}a{color:#000}h1,h2,strong{color:#000}address{border:1px solid #999}main{padding:0}}
 </style>
 </head>
-
 <body>
-
+<a class="skip" href="#main">Zum Inhalt springen</a>
 <header>
-  <h1 class="brand">ELIAS SPIRIT</h1>
-  <div class="subtitle">LICHT · BEWUSSTSEIN · INNERER FRIEDEN</div>
-  <div class="flag" aria-label="Libanesische Flagge">🇱🇧</div>
-
-  <div class="controls">
-    <button type="button" onclick="setLanguage('de')">Deutsch</button>
-    <button type="button" onclick="setLanguage('ar')">العربية</button>
-  </div>
+ <div class="bar">
+  <div class="brand">ELIAS SPIRIT<span>LICHT · BEWUSSTSEIN · INNERER FRIEDEN</span></div>
+  <nav class="top" aria-label="Seiten">
+   <a href="https://eliasspirit.online">Zur Hauptseite</a>
+   <a href="https://mein.online-impressum.de/elias-spirit">Impressum</a>
+   <span class="langsw" role="group" aria-label="Sprache">
+    <button type="button" id="btn-de" aria-pressed="true">Deutsch</button>
+    <button type="button" id="btn-ar" aria-pressed="false">العربية</button>
+   </span>
+  </nav>
+ </div>
 </header>
-
-<main>
-
-<!-- ==================== DEUTSCH ==================== -->
-
-<div id="german" lang="de">
-
-  <div class="intro">
-    <h2>Datenschutzerklärung</h2>
-    <p>
-      Der Schutz deiner persönlichen Daten ist uns wichtig.
-      In dieser Erklärung informieren wir dich darüber, welche
-      personenbezogenen Daten beim Besuch von ELIAS SPIRIT
-      verarbeitet werden, zu welchen Zwecken dies geschieht
-      und welche Rechte du hast.
-    </p>
-    <p><strong>Stand: 17. Dezember 2026</strong></p>
-  </div>
-
-  <section>
-    <h2>1. Verantwortlicher</h2>
-
-    <p>
-      Verantwortlich für die Verarbeitung personenbezogener
-      Daten im Zusammenhang mit dieser Website ist:
-    </p>
-
-    <p>
-      <strong>ELIAS SPIRIT</strong><br>
-      Verantwortlicher: Youssef Fayad<br>
-      Website:
-      <a href="https://www.eliasspirit.online">
-        www.eliasspirit.online
-      </a><br>
-      Weitere Website:
-      <a href="https://eliasspiritcom.wordpress.com">
-        eliasspiritcom.wordpress.com
-      </a><br>
-      E-Mail:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a><br>
-      WhatsApp:
-      <a href="https://wa.me/4924141212179">
-        0049 241 41212179
-      </a>
-    </p>
-
-    <p>
-      Du kannst uns über die genannten Kontaktmöglichkeiten
-      bei Fragen zum Datenschutz erreichen.
-    </p>
-
-    <p class="small">
-      Hinweis: Bitte prüfe, ob die genannten Kontaktdaten
-      aktuell sind und ob die Website-Adressen tatsächlich
-      auf deine veröffentlichten Internetseiten führen.
-    </p>
-  </section>
-
-  <section>
-    <h2>2. Zweck und Angebot der Website</h2>
-
-    <p>
-      ELIAS SPIRIT stellt kostenlose Inhalte und Informationen
-      zu spirituellen Themen bereit. Dazu können insbesondere
-      gehören:
-    </p>
-
-    <ul>
-      <li>Tarotkarten und symbolische Kartenlegungen,</li>
-      <li>Horoskope und astrologische Inhalte,</li>
-      <li>Informationen zu Liebe und Partnerschaft,</li>
-      <li>Traumdeutungen und numerologische Inhalte,</li>
-      <li>spirituelle Impulse und persönliche Reflexion,</li>
-      <li>allgemeine Informationen zu persönlichen und weltweiten Entwicklungen.</li>
-    </ul>
-
-    <p>
-      Die Inhalte werden kostenlos angeboten. Nach dem
-      derzeitigen Stand werden über diese Website keine
-      kostenpflichtigen Beratungen oder Zahlungen angeboten.
-    </p>
-
-    <p>
-      Die Nutzung der Inhalte ist freiwillig. Für die bloße
-      Betrachtung der Inhalte musst du uns grundsätzlich
-      keine zusätzlichen persönlichen Angaben mitteilen.
-    </p>
-  </section>
-
-  <section>
-    <h2>3. Hosting der Hauptwebsite und dieser Datenschutzseite</h2>
-
-    <p>
-      Die Hauptwebsite <strong>ELIAS SPIRIT</strong> wird
-      weiterhin über <strong>WordPress.com</strong>
-      bereitgestellt. Anbieter der Plattform ist Automattic Inc.
-      Diese Datenschutzerklärung wird dagegen als separate
-      HTML-Seite über <strong>GitHub Pages</strong>
-      veröffentlicht. GitHub Pages ist ein Hosting-Dienst
-      von GitHub, Inc.
-    </p>
-
-    <p>
-      Beim Aufruf der WordPress-Hauptwebsite können durch
-      WordPress.com und die dort aktivierten Funktionen
-      insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs,
-      aufgerufene Seiten, Browser- und Geräteinformationen
-      sowie technische Protokoll- und Sicherheitsdaten
-      verarbeitet werden.
-    </p>
-
-    <p>
-      Beim Aufruf dieser Datenschutzseite über GitHub Pages
-      können durch GitHub beziehungsweise die für den
-      Hostingbetrieb eingesetzte technische Infrastruktur
-      ebenfalls technische Zugriffsdaten verarbeitet werden.
-      Dazu können insbesondere IP-Adresse, Zeitpunkt des
-      Zugriffs, angeforderte Inhalte, Browser- und
-      Geräteinformationen sowie Server- und
-      Sicherheitsprotokolle gehören. Auf die internen
-      Verarbeitungsabläufe und konkreten Speicherfristen
-      der Anbieter haben wir nur begrenzten Einfluss.
-    </p>
-
-    <p>
-      Die Verarbeitung technischer Zugriffsdaten dient –
-      soweit sie zur Bereitstellung, Sicherheit und Stabilität
-      der jeweiligen Website erforderlich ist – unserem
-      berechtigten Interesse an einem sicheren und
-      funktionsfähigen Internetauftritt. Rechtsgrundlage ist,
-      soweit anwendbar, Art. 6 Abs. 1 lit. f DSGVO.
-    </p>
-
-    <p>
-      Weitere Informationen zu den Datenschutzpraktiken
-      der Anbieter findest du hier:
-    </p>
-
-    <ul>
-      <li>
-        <a href="https://automattic.com/privacy/"
-           target="_blank" rel="noopener noreferrer">
-          Datenschutzerklärung von Automattic
-        </a>
-      </li>
-      <li>
-        <a href="https://automattic.com/privacy-notice/"
-           target="_blank" rel="noopener noreferrer">
-          Datenschutzhinweise für Besucher von WordPress-Websites
-        </a>
-      </li>
-      <li>
-        <a href="https://wordpress.com/support/your-site-and-the-gdpr/"
-           target="_blank" rel="noopener noreferrer">
-          WordPress.com und die DSGVO
-        </a>
-      </li>
-      <li>
-        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-notice"
-           target="_blank" rel="noopener noreferrer">
-          Datenschutzhinweise von GitHub
-        </a>
-      </li>
-    </ul>
-
-    <p>
-      Je nach Dienst und Verarbeitung können Daten auch
-      außerhalb der Europäischen Union verarbeitet werden.
-      Bitte beachte deshalb zusätzlich die aktuellen
-      Datenschutzinformationen der jeweiligen Anbieter.
-      Wir haben keinen vollständigen Einblick in sämtliche
-      internen technischen Verarbeitungsvorgänge oder
-      Speicherfristen von WordPress.com und GitHub.
-    </p>
-  </section>
-
-  <section>
-    <h2>4. Cookies und vergleichbare Technologien</h2>
-
-    <p>
-      WordPress.com und gegebenenfalls auf der Hauptwebsite
-      aktivierte Funktionen können Cookies oder vergleichbare
-      Technologien verwenden. Diese Datenschutzseite wird
-      über GitHub Pages bereitgestellt; ob dabei im konkreten
-      Abruf Cookies oder vergleichbare Technologien eingesetzt
-      werden, richtet sich nach den Funktionen und technischen
-      Einstellungen des Dienstes.
-    </p>
-
-    <p>
-      Cookies sind kleine Dateien, die auf deinem Endgerät
-      gespeichert werden können. Sie können beispielsweise
-      für folgende Zwecke eingesetzt werden:
-    </p>
-
-    <ul>
-      <li>technisch notwendige Funktionen der Website,</li>
-      <li>Sicherheit und Schutz vor missbräuchlichen Zugriffen,</li>
-      <li>Speicherung bestimmter Einstellungen,</li>
-      <li>Statistik- und Analysefunktionen, sofern aktiviert,</li>
-      <li>Werbe- oder Drittanbieterfunktionen, sofern eingesetzt.</li>
-    </ul>
-
-    <p>
-      Welche Cookies im Einzelnen eingesetzt werden, hängt
-      von den Einstellungen des WordPress.com-Tarifs und den
-      aktivierten Website-Funktionen ab.
-    </p>
-
-    <p>
-      Technisch nicht notwendige Cookies oder vergleichbare
-      Technologien dürfen – soweit gesetzlich erforderlich –
-      erst nach einer wirksamen Einwilligung eingesetzt werden.
-      Die rechtliche Grundlage richtet sich insbesondere nach
-      § 25 TDDDG und, soweit personenbezogene Daten verarbeitet
-      werden, nach der DSGVO.
-    </p>
-
-    <p>
-      Du kannst Cookies außerdem über die Einstellungen
-      deines Browsers verwalten oder löschen. Werden bestimmte
-      Cookies blockiert, können einzelne Funktionen der
-      Website möglicherweise eingeschränkt sein.
-    </p>
-
-    <p class="notice">
-      <strong>Wichtig:</strong> Prüfe im WordPress.com-Dashboard,
-      welche Cookies, Statistik-, Werbe- und Analysefunktionen
-      tatsächlich aktiviert sind. Diese Erklärung ersetzt
-      kein erforderliches Einwilligungsbanner und keine
-      technische Prüfung der Website.
-    </p>
-
-    <p>
-      Weitere Informationen:
-      <a href="https://automattic.com/cookies/"
-         target="_blank" rel="noopener noreferrer">
-        Cookie-Richtlinie von Automattic
-      </a>.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. Freiwillige E-Mail-Benachrichtigungen</h2>
-
-    <p>
-      Sofern auf der Website eine Anmeldung für
-      E-Mail-Benachrichtigungen angeboten und von dir genutzt
-      wird, verarbeiten wir die von dir angegebene
-      E-Mail-Adresse, um dir die gewünschten Benachrichtigungen
-      zu senden.
-    </p>
-
-    <p>
-      Die Anmeldung erfolgt freiwillig. Rechtsgrundlage ist
-      deine Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO.
-    </p>
-
-    <p>
-      Du kannst deine Einwilligung jederzeit mit Wirkung für
-      die Zukunft widerrufen. Dafür kannst du einen
-      gegebenenfalls in der E-Mail enthaltenen Abmeldelink
-      verwenden oder uns unter
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>
-      kontaktieren.
-    </p>
-
-    <p>
-      Nach deiner Abmeldung werden deine Daten für den Versand
-      nicht weiter verwendet, soweit keine andere rechtliche
-      Grundlage für eine weitere Speicherung besteht.
-    </p>
-
-    <p class="small">
-      Dieser Abschnitt gilt nur, wenn tatsächlich eine
-      E-Mail-Anmeldung oder ein entsprechender
-      Benachrichtigungsdienst auf der Website eingerichtet ist.
-    </p>
-  </section>
-
-  <section>
-    <h2>6. Kontakt per E-Mail und WhatsApp</h2>
-
-    <p>
-      Wenn du uns per E-Mail oder WhatsApp kontaktierst,
-      verarbeiten wir die Informationen, die du uns
-      übermittelst. Dies können insbesondere sein:
-    </p>
-
-    <ul>
-      <li>dein Name oder Benutzername,</li>
-      <li>deine E-Mail-Adresse,</li>
-      <li>deine Telefonnummer,</li>
-      <li>der Inhalt deiner Nachricht,</li>
-      <li>freiwillig übermittelte Anhänge und weitere Angaben.</li>
-    </ul>
-
-    <p>
-      Wir verwenden diese Daten, um deine Anfrage zu bearbeiten,
-      dir zu antworten und gegebenenfalls weitere Kommunikation
-      zu ermöglichen.
-    </p>
-
-    <p>
-      Rechtsgrundlage ist je nach Inhalt deiner Anfrage
-      Art. 6 Abs. 1 lit. b DSGVO, sofern die Kommunikation
-      mit einem vorvertraglichen oder vertraglichen Zusammenhang
-      verbunden ist, oder Art. 6 Abs. 1 lit. f DSGVO aufgrund
-      unseres berechtigten Interesses an der Bearbeitung
-      von Anfragen.
-    </p>
-
-    <p>
-      Bei einer Kontaktaufnahme über WhatsApp werden Daten
-      auch durch WhatsApp beziehungsweise den jeweiligen
-      Anbieter des Dienstes verarbeitet. Dabei können
-      insbesondere Telefonnummer, Profilinformationen,
-      Kommunikationsdaten und technische Metadaten betroffen
-      sein. Auf diese Verarbeitung haben wir nur begrenzten
-      Einfluss.
-    </p>
-
-    <p>
-      Bitte beachte die
-      <a href="https://www.whatsapp.com/legal/privacy-policy"
-         target="_blank" rel="noopener noreferrer">
-        Datenschutzrichtlinie von WhatsApp/Meta
-      </a>.
-    </p>
-
-    <p>
-      Wenn du eine Kommunikation über WhatsApp nicht möchtest,
-      kannst du uns stattdessen per E-Mail kontaktieren.
-    </p>
-  </section>
-
-  <section>
-    <h2>7. Umgang mit rechtswidrigen Inhalten und Missbrauch</h2>
-
-    <p>
-      Wir erwarten einen respektvollen und rechtmäßigen Umgang
-      auf und im Zusammenhang mit unserer Website.
-    </p>
-
-    <p>Nicht gestattet sind insbesondere:</p>
-
-    <ul>
-      <li>Bedrohungen, Einschüchterungen und Belästigungen,</li>
-      <li>Beleidigungen, Verleumdungen und gezielte Rufschädigungen,</li>
-      <li>Erpressung oder andere rechtswidrige Handlungen,</li>
-      <li>die unbefugte Veröffentlichung personenbezogener Daten anderer Personen,</li>
-      <li>rechtswidrige Inhalte oder Handlungen, die anderen Personen schaden können.</li>
-    </ul>
-
-    <p>
-      Bei konkreten Anhaltspunkten für Rechtsverletzungen oder
-      Missbrauch können wir Informationen und Nachweise im
-      erforderlichen Umfang dokumentieren und speichern,
-      soweit dies zur Prüfung, Abwehr oder Durchsetzung von
-      Rechtsansprüchen oder zur Erfüllung gesetzlicher Pflichten
-      notwendig ist.
-    </p>
-
-    <p>
-      Sofern rechtlich erforderlich oder zulässig, können
-      Informationen an zuständige Behörden, Gerichte oder
-      sonstige berechtigte Stellen übermittelt werden.
-    </p>
-
-    <p>
-      Eine Speicherung erfolgt nicht unbegrenzt, sondern nur
-      so lange, wie sie für den jeweiligen rechtmäßigen Zweck
-      erforderlich ist oder gesetzliche Aufbewahrungspflichten
-      bestehen.
-    </p>
-
-    <p>
-      Die Meinungsfreiheit schützt nicht jede Äußerung und
-      rechtfertigt insbesondere keine strafbaren Beleidigungen,
-      Bedrohungen, Verleumdungen oder sonstigen Rechtsverletzungen.
-    </p>
-
-    <p>
-      Die Verarbeitung erfolgt je nach Sachverhalt auf Grundlage
-      von Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung)
-      oder Art. 6 Abs. 1 lit. f DSGVO (berechtigte Interessen
-      an der Rechtsdurchsetzung und dem Schutz der Website
-      und betroffener Personen).
-    </p>
-  </section>
-
-  <section>
-    <h2>8. Social Media und externe Links</h2>
-
-    <p>
-      Unsere Website kann Links zu externen Websites und
-      sozialen Netzwerken enthalten. Wenn du einen solchen
-      Link anklickst, verlässt du unsere Website.
-    </p>
-
-    <p>
-      Für die Verarbeitung personenbezogener Daten auf den
-      verlinkten Seiten sind die jeweiligen Anbieter
-      verantwortlich. Es gelten deren eigene
-      Datenschutzbestimmungen.
-    </p>
-
-    <p>
-      Wir haben keinen vollständigen Einfluss auf die
-      Datenverarbeitung durch externe Anbieter und können
-      dafür grundsätzlich keine Verantwortung übernehmen.
-    </p>
-
-    <p>
-      Ein bloßer Link führt nicht zwangsläufig dazu, dass
-      beim Aufruf unserer Website bereits Daten an den
-      verlinkten Anbieter übertragen werden. Bei eingebetteten
-      Inhalten oder externen Plugins kann dies jedoch anders sein.
-    </p>
-  </section>
-
-  <section>
-    <h2>9. Spirituelle Inhalte und persönliche Verantwortung</h2>
-
-    <p>
-      Die auf ELIAS SPIRIT bereitgestellten Tarot-,
-      Horoskop-, Traumdeutungs-, Numerologie- und sonstigen
-      spirituellen Inhalte dienen der allgemeinen Information,
-      Inspiration und persönlichen Reflexion.
-    </p>
-
-    <p>
-      Sie stellen keine garantierten Vorhersagen und keine
-      medizinische, psychologische, rechtliche oder finanzielle
-      Beratung dar. Sie ersetzen insbesondere keine professionelle
-      Beratung oder Behandlung durch qualifizierte Fachpersonen.
-    </p>
-
-    <p>
-      Persönliche Entscheidungen sollten nicht ausschließlich
-      auf Grundlage spiritueller Inhalte getroffen werden.
-      Jede Person bleibt für ihre eigenen Entscheidungen
-      und Handlungen verantwortlich.
-    </p>
-  </section>
-
-  <section>
-    <h2>10. Speicherdauer und Löschung</h2>
-
-    <p>
-      Wir speichern personenbezogene Daten nur so lange,
-      wie dies für den jeweiligen Zweck erforderlich ist
-      oder gesetzliche Aufbewahrungspflichten beziehungsweise
-      berechtigte rechtliche Gründe eine weitere Speicherung
-      verlangen.
-    </p>
-
-    <p>
-      Die konkrete Speicherdauer hängt von der Art der Daten
-      und dem jeweiligen Verarbeitungszweck ab. Beispielsweise
-      können Kontaktanfragen nach ihrer abschließenden
-      Bearbeitung gelöscht werden, sofern keine weitere
-      Aufbewahrung erforderlich ist.
-    </p>
-
-    <p>
-      Für technische Protokolle, Cookies und Daten, die durch
-      WordPress.com, GitHub Pages oder andere Anbieter
-      verarbeitet werden, können die Speicherfristen des
-      jeweiligen Anbieters gelten.
-    </p>
-
-    <p>
-      Wenn du eine Löschung deiner Daten beantragen möchtest,
-      kannst du uns unter
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>
-      kontaktieren.
-    </p>
-  </section>
-
-  <section>
-    <h2>11. Datensicherheit</h2>
-
-    <p>
-      Wir bemühen uns, personenbezogene Daten durch angemessene
-      technische und organisatorische Maßnahmen vor Verlust,
-      Manipulation, unberechtigtem Zugriff und unbefugter
-      Offenlegung zu schützen.
-    </p>
-
-    <p>
-      Die Hauptwebsite wird über WordPress.com und diese
-      Datenschutzseite über GitHub Pages bereitgestellt.
-      Die Sicherheit der jeweiligen Plattform hängt daher
-      auch von den Schutzmaßnahmen des entsprechenden
-      Anbieters ab.
-    </p>
-
-    <p>
-      Eine vollständige Sicherheit der Datenübertragung im
-      Internet kann nicht garantiert werden. Bitte übermittle
-      uns über Kontaktwege keine unnötigen sensiblen oder
-      besonders vertraulichen Informationen.
-    </p>
-  </section>
-
-  <section>
-    <h2>12. Deine Rechte nach der DSGVO</h2>
-
-    <p>
-      Du hast im Rahmen der gesetzlichen Voraussetzungen
-      insbesondere folgende Rechte:
-    </p>
-
-    <ul>
-      <li><strong>Auskunft:</strong> Du kannst erfahren, ob und welche personenbezogenen Daten wir über dich verarbeiten (Art. 15 DSGVO).</li>
-      <li><strong>Berichtigung:</strong> Du kannst die Korrektur unrichtiger Daten verlangen (Art. 16 DSGVO).</li>
-      <li><strong>Löschung:</strong> Du kannst unter den gesetzlichen Voraussetzungen die Löschung deiner Daten verlangen (Art. 17 DSGVO).</li>
-      <li><strong>Einschränkung:</strong> Du kannst die Einschränkung der Verarbeitung verlangen (Art. 18 DSGVO).</li>
-      <li><strong>Widerspruch:</strong> Du kannst aus Gründen, die sich aus deiner besonderen Situation ergeben, einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen (Art. 21 DSGVO).</li>
-      <li><strong>Datenübertragbarkeit:</strong> Du kannst unter den gesetzlichen Voraussetzungen die Übertragung deiner bereitgestellten Daten verlangen (Art. 20 DSGVO).</li>
-      <li><strong>Widerruf:</strong> Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO).</li>
-    </ul>
-
-    <p>Zur Ausübung deiner Rechte genügt eine Nachricht an:</p>
-
-    <p>
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>
-    </p>
-
-    <p>
-      Außerdem hast du das Recht, dich bei einer
-      Datenschutz-Aufsichtsbehörde zu beschweren,
-      insbesondere bei der Aufsichtsbehörde deines gewöhnlichen
-      Aufenthaltsortes, deines Arbeitsplatzes oder des Orts
-      des mutmaßlichen Datenschutzverstoßes (Art. 77 DSGVO).
-    </p>
-
-    <p>
-      Die Ausübung deiner Rechte richtet sich nach den
-      gesetzlichen Voraussetzungen und möglichen Ausnahmen.
-    </p>
-  </section>
-
-  <section>
-    <h2>13. Änderungen dieser Datenschutzerklärung</h2>
-
-    <p>
-      Wir können diese Datenschutzerklärung anpassen,
-      wenn sich die Website, die eingesetzten technischen
-      Funktionen, die Datenverarbeitung oder die rechtlichen
-      Anforderungen ändern.
-    </p>
-
-    <p>
-      Die jeweils aktuelle Fassung wird auf dieser Website
-      veröffentlicht. Das Datum am Anfang der Erklärung
-      zeigt den Stand der letzten Überarbeitung an.
-    </p>
-  </section>
-
-  <section>
-    <h2>14. Kontakt bei Datenschutzfragen</h2>
-
-    <p>
-      Wenn du Fragen zur Verarbeitung deiner personenbezogenen
-      Daten hast oder deine Datenschutzrechte ausüben möchtest,
-      kannst du uns kontaktieren:
-    </p>
-
-    <p>
-      <strong>ELIAS SPIRIT – Youssef Fayad</strong><br>
-      E-Mail:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a><br>
-      WhatsApp:
-      <a href="https://wa.me/4924141212179">
-        0049 241 41212179
-      </a>
-    </p>
-  </section>
-
+<main id="main">
+<div id="lang-de">
+<div class="kicker">ELIAS SPIRIT</div>
+<h1>Datenschutzerklärung</h1>
+<p class="stand">Stand: 23. Dezember 2026</p>
+<p class="lead">Der Schutz deiner persönlichen Daten ist mir wichtig. Diese Erklärung sagt dir genau, welche Daten beim Besuch dieser Website verarbeitet werden, warum das geschieht, wer daran beteiligt ist und welche Rechte du hast. Sie beschreibt den tatsächlichen technischen Aufbau dieser Website und enthält keine pauschalen Textbausteine.</p>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Inhalt</h2><ol>
+<li><span class="n">1</span><a href="#de-verantwortlicher">Verantwortlicher</a></li>
+<li><span class="n">2</span><a href="#de-kurzfassung">Kurzfassung</a></li>
+<li><span class="n">3</span><a href="#de-hosting-github">Hosting über GitHub Pages</a></li>
+<li><span class="n">4</span><a href="#de-hosting-wordpress">Hauptwebsite über WordPress.com</a></li>
+<li><span class="n">5</span><a href="#de-cookies">Cookies und vergleichbare Technologien</a></li>
+<li><span class="n">6</span><a href="#de-berechnungen">Interaktive Berechnungen: deine Eingaben bleiben auf deinem Gerät</a></li>
+<li><span class="n">7</span><a href="#de-kontakt-email">Kontakt per E-Mail</a></li>
+<li><span class="n">8</span><a href="#de-whatsapp">Kontakt über WhatsApp</a></li>
+<li><span class="n">9</span><a href="#de-soziale-netzwerke">Soziale Netzwerke und externe Links</a></li>
+<li><span class="n">10</span><a href="#de-empfaenger">Empfänger und Übermittlung in Drittländer</a></li>
+<li><span class="n">11</span><a href="#de-speicherdauer">Speicherdauer</a></li>
+<li><span class="n">12</span><a href="#de-datensicherheit">Datensicherheit</a></li>
+<li><span class="n">13</span><a href="#de-rechte">Deine Rechte</a></li>
+<li><span class="n">14</span><a href="#de-keine-automatisierung">Keine automatisierte Entscheidungsfindung</a></li>
+<li><span class="n">15</span><a href="#de-keine-pflicht">Keine Pflicht zur Bereitstellung von Daten</a></li>
+<li><span class="n">16</span><a href="#de-kinder">Kinder und Jugendliche</a></li>
+<li><span class="n">17</span><a href="#de-hinweis-inhalte">Hinweis zu den Inhalten</a></li>
+<li><span class="n">18</span><a href="#de-aenderungen">Änderungen dieser Datenschutzerklärung</a></li>
+</ol></nav>
+<section id="de-verantwortlicher"><h2>1. Verantwortlicher</h2>
+<p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit diesem Internetangebot ist:</p>
+<address>
+<strong>ELIAS SPIRIT – Youssef Fayad</strong><br>
+c/o Online-Impressum 9753<br>
+Europaring 90<br>
+53757 Sankt Augustin<br>
+Deutschland<br>
+E-Mail: <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a><br>
+Telefon: +49 177 4642669
+</address>
+<p>Die vollständige Anbieterkennzeichnung nach § 5 DDG findest du im <a href="https://mein.online-impressum.de/elias-spirit" target="_blank" rel="noopener">Impressum</a>.</p>
+<p>Ein betrieblicher Datenschutzbeauftragter ist nicht zu benennen, weil die gesetzlichen Voraussetzungen dafür nicht vorliegen (§ 38 BDSG). Fragen zum Datenschutz beantwortet der Verantwortliche selbst unter der oben genannten E-Mail-Adresse.</p>
+</section>
+<section id="de-kurzfassung"><h2>2. Kurzfassung</h2>
+<p>Diese Website ist ein kostenloses Informationsangebot zu spirituellen Themen. Es gibt kein Benutzerkonto, keine Registrierung, keinen Newsletter, keinen Shop und keine Zahlungen.</p>
+<ul>
+<li>Wir selbst betreiben <strong>keine Analyse-, Werbe- oder Trackingdienste</strong> und legen keine Nutzerprofile an.</li>
+<li>Wir setzen <strong>keine Marketing-Cookies</strong> und <strong>keine Social-Media-Plugins</strong> ein.</li>
+<li>Die interaktiven Berechnungen auf dieser Website laufen <strong>ausschließlich in deinem Browser</strong>. Deine Eingaben werden nicht an uns oder an Dritte übertragen und nicht gespeichert.</li>
+<li>Personenbezogene Daten fallen nur an, wenn du uns <strong>freiwillig kontaktierst</strong> (E-Mail oder WhatsApp), und technisch bedingt beim Aufruf der Seiten durch den <strong>Hostinganbieter</strong> (IP-Adresse in Server-Protokollen).</li>
+</ul>
+</section>
+<section id="de-hosting-github"><h2>3. Hosting über GitHub Pages</h2>
+<p>Diese Website und die damit verbundenen Unterseiten werden über <strong>GitHub Pages</strong> bereitgestellt. Anbieter ist die GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, ein Unternehmen der Microsoft-Gruppe.</p>
+<p>Beim Aufruf einer Seite verarbeitet GitHub technisch bedingt Zugriffsdaten. Dazu gehören insbesondere:</p>
+<ul>
+<li>IP-Adresse des aufrufenden Geräts,</li>
+<li>Datum und Uhrzeit des Zugriffs,</li>
+<li>aufgerufene Datei bzw. URL und übertragene Datenmenge,</li>
+<li>verweisende Seite (Referrer),</li>
+<li>Browser, Betriebssystem und Geräteinformationen,</li>
+<li>Statusmeldungen und Fehlerprotokolle.</li>
+</ul>
+<p>Diese Verarbeitung ist erforderlich, um die Seiten auszuliefern, die Systemsicherheit zu gewährleisten und Angriffe abzuwehren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung des Angebots).</p>
+<p>Wir erhalten keine personenbezogenen Auswertungen dieser Protokolle und haben keinen Zugriff auf die Rohdaten. Wie lange GitHub diese Daten speichert, legt GitHub nach eigenen Angaben und Sicherheitserfordernissen fest; darauf haben wir keinen Einfluss.</p>
+<p>GitHub ist nach dem EU-U.S. Data Privacy Framework zertifiziert und stützt Übermittlungen in die USA zusätzlich auf die Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO. Ein Data Processing Agreement stellt GitHub bereit. Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> und <a href="https://github.com/customer-terms/github-data-protection-agreement" target="_blank" rel="noopener">GitHub Data Protection Agreement</a>.</p>
+</section>
+<section id="de-hosting-wordpress"><h2>4. Hauptwebsite über WordPress.com</h2>
+<p>Die Hauptwebsite <a href="https://eliasspirit.online" target="_blank" rel="noopener">eliasspirit.online</a> wird über <strong>WordPress.com</strong> bereitgestellt. Anbieter ist die Automattic Inc., 60 29th Street #343, San Francisco, CA 94110, USA; für Nutzer im Europäischen Wirtschaftsraum handelt die Aut O’Mattic A8C Ireland Ltd., Grand Canal Dock, 25 Herbert Pl, Dublin, Irland.</p>
+<p>Beim Aufruf der Hauptwebsite verarbeitet WordPress.com technische Zugriffsdaten, insbesondere IP-Adresse, Zeitpunkt des Zugriffs, aufgerufene Seiten, Browser- und Geräteinformationen, Spracheinstellungen sowie Angaben zur Nutzung. Für die Website können Statistikfunktionen von WordPress.com aktiv sein; dabei wird ein Zählpixel von <em>pixel.wp.com</em> geladen, und es können Cookies oder vergleichbare Technologien eingesetzt werden, die der Reichweitenmessung und der Funktion der Website dienen. Soweit du bei WordPress.com angemeldet bist, können zusätzlich Anmelde-Cookies anfallen.</p>
+<p>Rechtsgrundlage für die technisch erforderliche Bereitstellung und die Sicherheit der Website ist Art. 6 Abs. 1 lit. f DSGVO. Für eine Reichweitenmessung mit Cookies gilt § 25 Abs. 1 TDDDG; soweit danach eine Einwilligung erforderlich ist, erfolgt die Verarbeitung nur auf Grundlage deiner Einwilligung, die du jederzeit widerrufen kannst.</p>
+<p>Automattic verarbeitet diese Daten als Auftragsverarbeiterin für die Website und in eigener Verantwortung für eigene Zwecke nach den eigenen Datenschutzhinweisen: <a href="https://automattic.com/privacy/" target="_blank" rel="noopener">Datenschutzerklärung von Automattic</a> und <a href="https://automattic.com/privacy-notice/" target="_blank" rel="noopener">Hinweise für Besucher von WordPress-Websites</a>. Übermittlungen in die USA stützt Automattic auf die Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO.</p>
+<p>Von WordPress.com erhalten wir ausschließlich zusammengefasste Angaben zur Nutzung, etwa die Anzahl der Seitenaufrufe. Einzelne Besucherprofile erhalten wir nicht.</p>
+</section>
+<section id="de-cookies"><h2>5. Cookies und vergleichbare Technologien</h2>
+<p>Diese Website selbst setzt <strong>keine Cookies</strong> und verwendet keine vergleichbaren Speichertechnologien wie Local Storage, Session Storage, Fingerprinting oder Zählpixel. Deshalb gibt es hier auch kein Cookie-Banner: Es gibt nichts, worin du einwilligen müsstest.</p>
+<p>Auf der über WordPress.com bereitgestellten Hauptwebsite können, wie in Abschnitt 4 beschrieben, Cookies und ein Zählpixel von WordPress.com zum Einsatz kommen. Auf derartige Cookies haben wir keinen technischen Einfluss; sie richten sich nach den Einstellungen und Funktionen des Anbieters.</p>
+<p>Du kannst Cookies in deinem Browser jederzeit ansehen, blockieren oder löschen. Die Nutzung dieser Website ist davon nicht abhängig, weil wir keine Cookies benötigen.</p>
+</section>
+<section id="de-berechnungen"><h2>6. Interaktive Berechnungen: deine Eingaben bleiben auf deinem Gerät</h2>
+<p>Auf dieser Website gibt es Werkzeuge, die aus deinen Angaben symbolische Ergebnisse berechnen, zum Beispiel ein persönliches Talisman-Motiv, Namens- und Zahlenberechnungen oder die Zuordnung zu einem Tierkreiszeichen. Dafür kannst du folgende Angaben eintragen:</p>
+<ul>
+<li>deinen Vor- bzw. Namen,</li>
+<li>die Vornamen deiner Mutter und deines Vaters,</li>
+<li>dein Geburtsdatum,</li>
+<li>optional den Namen und das Geburtsdatum einer zweiten Person, wenn du diese Angaben kennst.</li>
+</ul>
+<p><strong>Diese Angaben werden ausschließlich lokal in deinem Browser mit JavaScript verarbeitet.</strong> Sie werden nicht an einen Server übertragen, weder an uns noch an Dritte. Es findet keine Speicherung, keine Protokollierung und keine Auswertung durch uns statt. Wir erfahren nicht, was du eingibst, und können es auch nicht nachvollziehen. Beim Neuladen oder Schließen der Seite sind die Eingaben verworfen.</p>
+<p>Für diese Verarbeitung werden keine Cookies und keine Speichertechnologien nach § 25 TDDDG eingesetzt. Da die Daten dein Gerät nicht verlassen, findet insoweit auch keine Übermittlung an uns statt.</p>
+<p>Wenn du Angaben zu einer anderen Person einträgst, bist du selbst dafür verantwortlich, dass du dazu berechtigt bist und dass deren Interessen gewahrt bleiben. Bitte gib dort keine Angaben ein, die du nicht weitergeben darfst.</p>
+</section>
+<section id="de-kontakt-email"><h2>7. Kontakt per E-Mail</h2>
+<p>Wenn du uns per E-Mail schreibst, verarbeiten wir deine E-Mail-Adresse, den von dir angegebenen Namen und den Inhalt deiner Nachricht einschließlich eventueller Anhänge, um deine Anfrage zu beantworten.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn deine Anfrage auf eine angebotene Leistung oder deren Anbahnung gerichtet ist, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen).</p>
+<p>Wir löschen die Daten, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Solche Pflichten können sich insbesondere aus handels- und steuerrechtlichen Vorschriften ergeben; in diesem Fall werden die Daten bis zum Ablauf der Frist aufbewahrt und danach gelöscht.</p>
+<p>Die E-Mails werden bei dem von uns genutzten E-Mail-Anbieter gespeichert. Eine Weitergabe an Dritte erfolgt nicht, außer wir sind gesetzlich dazu verpflichtet oder du hast ausdrücklich eingewilligt. Bitte beachte, dass der Versand per E-Mail nicht Ende-zu-Ende-verschlüsselt ist.</p>
+</section>
+<section id="de-whatsapp"><h2>8. Kontakt über WhatsApp</h2>
+<p>Auf der Website findest du einen Link zu WhatsApp (wa.me). Es ist ein einfacher Link, kein eingebundenes Plugin und kein Skript. Erst wenn du den Link anklickst, verlässt du unsere Website und der Dienst von WhatsApp wird geöffnet.</p>
+<p>Anbieter ist die WhatsApp Ireland Ltd., 4 Grand Canal Square, Dublin 2, Irland, ein Unternehmen der Meta-Gruppe. Wenn du uns über WhatsApp schreibst, erhalten wir deine Telefonnummer, deinen Profilnamen und den Inhalt der Nachricht einschließlich der von dir übermittelten Dateien. Wir verarbeiten diese Daten, um deine Anfrage zu beantworten; Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Die Löschung erfolgt wie bei E-Mail-Anfragen nach abschließender Bearbeitung, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+<p>Für die Nutzung von WhatsApp und die dabei stattfindende Verarbeitung ist WhatsApp bzw. Meta in eigener Verantwortung zuständig. Dabei können Daten in Drittländer, insbesondere in die USA, übermittelt werden. Auf diese Verarbeitung haben wir keinen Einfluss; bitte lies die Datenschutzhinweise von WhatsApp: <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp Datenschutzrichtlinie</a>.</p>
+<p>Bitte sende uns über WhatsApp keine besonders sensiblen Daten, etwa Gesundheitsdaten oder Angaben zu politischen, religiösen oder weltanschaulichen Überzeugungen.</p>
+</section>
+<section id="de-soziale-netzwerke"><h2>9. Soziale Netzwerke und externe Links</h2>
+<p>Die Website enthält Links zu externen Angeboten, zum Beispiel zu WhatsApp, WordPress, GitHub oder zu Profilen in sozialen Netzwerken. Das sind einfache Text- und Bildlinks. Es sind <strong>keine Plugins, keine eingebetteten Videos und keine iFrames</strong> von Drittanbietern eingebunden. Solange du einen solchen Link nicht anklickst, werden keine Daten an den jeweiligen Anbieter übertragen.</p>
+<p>Erst mit dem Anklicken eines Links wird eine Verbindung zum Server des Anbieters hergestellt; dabei erhält der Anbieter unter anderem deine IP-Adresse und kann Cookies setzen. Für die Verarbeitung nach dem Verlassen unserer Website ist der jeweilige Anbieter verantwortlich. Es gelten dessen Datenschutzbestimmungen.</p>
+</section>
+<section id="de-empfaenger"><h2>10. Empfänger und Übermittlung in Drittländer</h2>
+<p>Empfänger personenbezogener Daten sind ausschließlich:</p>
+<ul>
+<li><strong>GitHub, Inc. (USA)</strong> als Hostinganbieter dieser Website,</li>
+<li><strong>Automattic Inc. bzw. Aut O’Mattic A8C Ireland Ltd.</strong> als Anbieter von WordPress.com für die Hauptwebsite,</li>
+<li>der von uns genutzte <strong>E-Mail-Anbieter</strong> für eingehende Nachrichten,</li>
+<li><strong>WhatsApp Ireland Ltd. bzw. Meta</strong> nur dann, wenn du uns über WhatsApp kontaktierst.</li>
+</ul>
+<p>Eine Weitergabe zu Werbe- oder Analysezwecken findet nicht statt. Eine Weitergabe erfolgt nur, soweit wir gesetzlich dazu verpflichtet sind oder du ausdrücklich eingewilligt hast.</p>
+<p>Bei GitHub und Automattic werden Daten in den USA verarbeitet. Die Übermittlung erfolgt auf Grundlage der Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO; GitHub ist zusätzlich nach dem EU-U.S. Data Privacy Framework zertifiziert. Bei WhatsApp richtet sich die Übermittlung nach den Garantien des Anbieters.</p>
+</section>
+<section id="de-speicherdauer"><h2>11. Speicherdauer</h2>
+<p>Wir speichern selbst keine Nutzungsdaten und führen keine Nutzerkonten. Daraus folgt:</p>
+<ul>
+<li><strong>Berechnungen auf der Website:</strong> keine Speicherung, weder bei dir noch bei uns; die Eingaben bestehen nur, solange die Seite geöffnet ist.</li>
+<li><strong>Kontaktanfragen per E-Mail oder WhatsApp:</strong> Aufbewahrung bis zur abschließenden Bearbeitung, danach Löschung, soweit keine gesetzlichen Aufbewahrungsfristen gelten.</li>
+<li><strong>Server-Protokolle beim Hosting:</strong> Die Speicherdauer bestimmen GitHub bzw. Automattic nach eigenen Sicherheits- und Betriebserfordernissen; wir haben darauf keinen Einfluss und keinen Zugriff auf die Rohdaten.</li>
+</ul>
+</section>
+<section id="de-datensicherheit"><h2>12. Datensicherheit</h2>
+<p>Diese Website wird ausschließlich über eine verschlüsselte Verbindung nach dem aktuellen Stand der Technik (HTTPS/TLS) ausgeliefert. Eine unverschlüsselte Verbindung wird nicht angeboten. Da wir keine personenbezogenen Daten in einer eigenen Datenbank speichern und keine Benutzerkonten führen, gibt es bei uns keinen Bestand an Nutzerdaten, der geschützt werden müsste.</p>
+<p>Bitte beachte, dass die Übertragung von Daten im Internet Sicherheitslücken aufweisen kann, die außerhalb unseres Einflussbereichs liegen, insbesondere bei der Nutzung von E-Mail und Messengerdiensten.</p>
+</section>
+<section id="de-rechte"><h2>13. Deine Rechte</h2>
+<p>Du hast nach der DSGVO folgende Rechte:</p>
+<ul>
+<li><strong>Auskunft</strong> über die zu deiner Person verarbeiteten Daten (Art. 15 DSGVO),</li>
+<li><strong>Berichtigung</strong> unrichtiger Daten (Art. 16 DSGVO),</li>
+<li><strong>Löschung</strong> (Art. 17 DSGVO),</li>
+<li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO),</li>
+<li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO),</li>
+<li><strong>Widerspruch</strong> gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO),</li>
+<li><strong>Widerruf einer Einwilligung</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO).</li>
+</ul>
+<p>Für die Ausübung genügt eine Nachricht an <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a>. Wir antworten unverzüglich, in der Regel innerhalb eines Monats nach Eingang.</p>
+<p>Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für den Verantwortlichen zuständig ist:</p>
+<address>
+<strong>Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</strong><br>
+Kavalleriestraße 2–4<br>
+40213 Düsseldorf<br>
+Postfach 20 04 44, 40102 Düsseldorf<br>
+Telefon: 0211 38424-0<br>
+E-Mail: <a href="mailto:poststelle@ldi.nrw.de">poststelle@ldi.nrw.de</a><br>
+<a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a>
+</address>
+<p>Du kannst dich auch an die Aufsichtsbehörde deines gewöhnlichen Aufenthaltsorts oder deines Arbeitsplatzes wenden.</p>
+</section>
+<section id="de-keine-automatisierung"><h2>14. Keine automatisierte Entscheidungsfindung</h2>
+<p>Es findet keine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne des Art. 22 DSGVO statt. Die Ergebnisse der Berechnungen auf dieser Website sind symbolische, von dir selbst ausgelöste Ausgaben; sie haben keine rechtliche Wirkung und beeinflussen keine Entscheidungen über dich.</p>
+</section>
+<section id="de-keine-pflicht"><h2>15. Keine Pflicht zur Bereitstellung von Daten</h2>
+<p>Du bist nicht verpflichtet, uns personenbezogene Daten bereitzustellen. Die Nutzung der Website ist ohne jede Angabe möglich; die Berechnungen funktionieren vollständig, ohne dass Daten übertragen werden. Es entstehen keine Nachteile, wenn du keine Daten angibst – es entstehen überhaupt keine Daten, solange du uns nicht kontaktierst.</p>
+</section>
+<section id="de-kinder"><h2>16. Kinder und Jugendliche</h2>
+<p>Das Angebot richtet sich an Erwachsene und nicht an Kinder. Wir fordern wissentlich keine personenbezogenen Daten von Kindern unter 16 Jahren an und verarbeiten solche Daten nicht wissentlich. Wenn du erfährst, dass ein Kind uns Daten übermittelt hat, genügt eine Nachricht an die oben genannte Adresse; wir löschen die Daten dann.</p>
+</section>
+<section id="de-hinweis-inhalte"><h2>17. Hinweis zu den Inhalten</h2>
+<p>Die Inhalte dieser Website sind spirituelle Impulse, symbolische Deutungen und Unterhaltung. Sie ersetzen keine medizinische, psychotherapeutische, rechtliche oder finanzielle Beratung und enthalten keine Heilversprechen. Ergebnisse von Berechnungen sind symbolisch zu verstehen und keine Vorhersage künftiger Ereignisse. Entscheidungen triffst du eigenverantwortlich.</p>
+</section>
+<section id="de-aenderungen"><h2>18. Änderungen dieser Datenschutzerklärung</h2>
+<p>Diese Datenschutzerklärung hat den Stand 23. Dezember 2026. Wir passen sie an, wenn sich die Verarbeitung personenbezogener Daten ändert, etwa wenn neue Funktionen hinzukommen. Es gilt die jeweils auf dieser Seite veröffentlichte Fassung.</p>
+<p>Bei Fragen zum Datenschutz erreichst du uns unter <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a>.</p>
+</section>
 </div>
-
-<!-- ==================== العربية ==================== -->
-
-<div id="arabic" class="arabic" lang="ar" hidden>
-
-  <div class="intro">
-    <h2>سياسة الخصوصية</h2>
-
-    <p>
-      إن حماية بياناتك الشخصية أمر مهم بالنسبة لنا.
-      نوضح لك في هذه السياسة ما هي البيانات الشخصية التي
-      قد تتم معالجتها عند زيارة موقع ELIAS SPIRIT،
-      ولماذا تتم معالجتها، وما هي الحقوق التي تتمتع بها.
-    </p>
-
-    <p><strong>آخر تحديث: 17 ديسمبر 2026</strong></p>
-  </div>
-
-  <section>
-    <h2>1. الجهة المسؤولة</h2>
-
-    <p>
-      الجهة المسؤولة عن معالجة البيانات الشخصية المتعلقة
-      بهذا الموقع هي:
-    </p>
-
-    <p>
-      <strong>ELIAS SPIRIT</strong><br>
-      المسؤول: Youssef Fayad<br>
-      الموقع:
-      <a href="https://www.eliasspirit.online">
-        www.eliasspirit.online
-      </a><br>
-      موقع آخر:
-      <a href="https://eliasspiritcom.wordpress.com">
-        eliasspiritcom.wordpress.com
-      </a><br>
-      البريد الإلكتروني:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a><br>
-      واتساب:
-      <a href="https://wa.me/4924141212179">
-        0049 241 41212179
-      </a>
-    </p>
-
-    <p>
-      يمكنك التواصل معنا عبر وسائل الاتصال المذكورة
-      إذا كانت لديك أسئلة تتعلق بحماية بياناتك.
-    </p>
-  </section>
-
-  <section>
-    <h2>2. هدف الموقع والخدمات المقدمة</h2>
-
-    <p>
-      يقدم موقع ELIAS SPIRIT محتوى ومعلومات مجانية
-      حول المواضيع الروحانية. وقد يشمل ذلك بشكل خاص:
-    </p>
-
-    <ul>
-      <li>بطاقات التاروت والقراءات الرمزية،</li>
-      <li>الأبراج والمحتوى الفلكي،</li>
-      <li>الحب والعلاقات والتوافق،</li>
-      <li>تفسير الأحلام وعلم الأرقام،</li>
-      <li>الإلهام الروحي والتأمل الشخصي،</li>
-      <li>معلومات عامة حول التطورات الشخصية والعالمية.</li>
-    </ul>
-
-    <p>
-      يتم تقديم المحتوى مجاناً. ووفقاً للوضع الحالي،
-      لا يقدم الموقع استشارات مدفوعة أو خدمات دفع من خلاله.
-    </p>
-
-    <p>
-      استخدام المحتوى اختياري، ولا يتطلب مجرد تصفح
-      الصفحات منك تقديم معلومات شخصية إضافية إلينا.
-    </p>
-  </section>
-
-  <section>
-    <h2>3. استضافة الموقع الرئيسي وصفحة سياسة الخصوصية</h2>
-
-    <p>
-      يتم تشغيل موقع <strong>ELIAS SPIRIT</strong>
-      الرئيسي عبر منصة <strong>WordPress.com</strong>
-      التابعة لشركة Automattic Inc. أما صفحة سياسة
-      الخصوصية هذه، فتُنشر كصفحة HTML مستقلة عبر خدمة
-      <strong>GitHub Pages</strong> التابعة لشركة GitHub, Inc.
-    </p>
-
-    <p>
-      عند زيارة الموقع الرئيسي المستضاف لدى WordPress.com،
-      قد تتم معالجة بيانات تقنية، ومنها عنوان IP وتاريخ
-      ووقت الزيارة والصفحات التي تمت مشاهدتها ومعلومات
-      المتصفح والجهاز وسجلات التشغيل والأمان، وذلك من
-      خلال المنصة والوظائف المفعلة عليها.
-    </p>
-
-    <p>
-      وعند زيارة صفحة سياسة الخصوصية هذه عبر GitHub Pages،
-      قد تقوم GitHub أو البنية التقنية المستخدمة للاستضافة
-      بمعالجة بيانات تقنية مماثلة، مثل عنوان IP ووقت الوصول
-      والملفات المطلوبة ومعلومات المتصفح والجهاز وسجلات
-      الخادم والأمان. ولا نملك اطلاعاً كاملاً على جميع
-      عمليات المعالجة الداخلية أو مدد الاحتفاظ لدى مزودي الخدمة.
-    </p>
-
-    <p>
-      تُستخدم بيانات الوصول التقنية، بالقدر اللازم لتوفير
-      الموقع وحمايته وضمان استقراره، لتحقيق مصلحتنا المشروعة
-      في تشغيل موقع آمن وسليم. ويكون الأساس القانوني،
-      متى انطبق، المادة 6 الفقرة 1 (f) من اللائحة العامة
-      لحماية البيانات GDPR.
-    </p>
-
-    <p>
-      للمزيد من المعلومات حول ممارسات الخصوصية لدى
-      مزودي الخدمة، يمكنك مراجعة الروابط التالية:
-    </p>
-
-    <ul>
-      <li>
-        <a href="https://automattic.com/privacy/"
-           target="_blank" rel="noopener noreferrer">
-          سياسة الخصوصية لشركة Automattic
-        </a>
-      </li>
-      <li>
-        <a href="https://automattic.com/privacy-notice/"
-           target="_blank" rel="noopener noreferrer">
-          إشعار الخصوصية لزوار مواقع WordPress
-        </a>
-      </li>
-      <li>
-        <a href="https://wordpress.com/support/your-site-and-the-gdpr/"
-           target="_blank" rel="noopener noreferrer">
-          WordPress.com واللائحة الأوروبية لحماية البيانات
-        </a>
-      </li>
-      <li>
-        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-notice"
-           target="_blank" rel="noopener noreferrer">
-          إشعار الخصوصية لدى GitHub
-        </a>
-      </li>
-    </ul>
-
-    <p>
-      بحسب الخدمة وطبيعة المعالجة، قد تتم معالجة البيانات
-      أيضاً خارج الاتحاد الأوروبي. لذلك يُرجى مراجعة
-      إشعارات الخصوصية الحالية لكل مزود خدمة. وليس لدينا
-      اطلاع كامل على جميع العمليات التقنية الداخلية أو
-      مدد الاحتفاظ بالبيانات لدى WordPress.com وGitHub.
-    </p>
-  </section>
-
-  <section>
-    <h2>4. ملفات تعريف الارتباط والتقنيات المشابهة</h2>
-
-    <p>
-      قد تستخدم WordPress.com وبعض الوظائف المفعلة على
-      الموقع الرئيسي ملفات تعريف الارتباط (Cookies)
-      أو تقنيات مشابهة. أما صفحة سياسة الخصوصية هذه
-      فتُستضاف عبر GitHub Pages؛ ويعتمد استخدام ملفات
-      تعريف الارتباط أو التقنيات المشابهة عند فتحها
-      على الوظائف والإعدادات التقنية للخدمة.
-    </p>
-
-    <p>
-      ملفات تعريف الارتباط هي ملفات صغيرة قد يتم حفظها
-      على جهازك، ويمكن استخدامها لأغراض مثل:
-    </p>
-
-    <ul>
-      <li>تشغيل الوظائف التقنية الضرورية للموقع،</li>
-      <li>الأمان والحماية من الاستخدام غير المشروع،</li>
-      <li>حفظ بعض الإعدادات والتفضيلات،</li>
-      <li>الإحصاءات والتحليل إذا كانت هذه الوظائف مفعلة،</li>
-      <li>الإعلانات أو خدمات الأطراف الخارجية إذا تم استخدامها.</li>
-    </ul>
-
-    <p>
-      يعتمد نوع ملفات تعريف الارتباط المستخدمة على
-      إعدادات خطة WordPress.com والوظائف المفعلة في الموقع.
-    </p>
-
-    <p>
-      لا يجوز استخدام ملفات تعريف الارتباط أو التقنيات
-      غير الضرورية إلا بعد الحصول على موافقة صحيحة عندما
-      يفرض القانون ذلك. ويعتمد الأساس القانوني على المادة
-      25 من قانون حماية البيانات والخصوصية في الاتصالات
-      الإلكترونية الألماني TDDDG، وكذلك على اللائحة
-      الأوروبية GDPR عند معالجة بيانات شخصية.
-    </p>
-
-    <p>
-      يمكنك أيضاً إدارة ملفات تعريف الارتباط أو حذفها
-      من إعدادات المتصفح. وقد يؤدي حظر بعضها إلى عدم
-      عمل بعض وظائف الموقع بشكل كامل.
-    </p>
-
-    <p class="notice">
-      <strong>ملاحظة مهمة:</strong>
-      يجب التحقق من إعدادات WordPress.com لمعرفة ملفات
-      تعريف الارتباط والإعلانات والإحصاءات والتحليلات
-      المفعلة فعلياً. ولا تحل هذه السياسة محل لافتة
-      الموافقة المطلوبة قانونياً أو الفحص التقني للموقع.
-    </p>
-
-    <p>
-      <a href="https://automattic.com/cookies/"
-         target="_blank" rel="noopener noreferrer">
-        سياسة ملفات تعريف الارتباط لدى Automattic
-      </a>.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. الإشعارات الاختيارية عبر البريد الإلكتروني</h2>
-
-    <p>
-      إذا كان الموقع يوفر خدمة التسجيل لتلقي الإشعارات
-      عبر البريد الإلكتروني وقمت باستخدامها، فسنقوم
-      بمعالجة عنوان بريدك الإلكتروني لإرسال الإشعارات
-      التي طلبتها.
-    </p>
-
-    <p>
-      التسجيل اختياري. والأساس القانوني لمعالجة البيانات
-      هو موافقتك وفقاً للمادة 6 الفقرة 1 (a) من اللائحة
-      الأوروبية GDPR.
-    </p>
-
-    <p>
-      يمكنك سحب موافقتك في أي وقت وبأثر مستقبلي، وذلك
-      عبر رابط إلغاء الاشتراك الموجود في الرسالة إن توفر،
-      أو من خلال التواصل معنا عبر البريد الإلكتروني:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>.
-    </p>
-
-    <p>
-      بعد إلغاء الاشتراك، لن نستخدم عنوانك لإرسال
-      الإشعارات، ما لم يوجد أساس قانوني آخر يبرر
-      الاحتفاظ ببعض البيانات.
-    </p>
-
-    <p class="small">
-      ينطبق هذا القسم فقط إذا كانت خدمة التسجيل
-      والإشعارات عبر البريد الإلكتروني مفعلة فعلياً
-      على الموقع.
-    </p>
-  </section>
-
-  <section>
-    <h2>6. التواصل عبر البريد الإلكتروني وواتساب</h2>
-
-    <p>
-      عندما تتواصل معنا عبر البريد الإلكتروني أو واتساب،
-      قد نقوم بمعالجة المعلومات التي ترسلها إلينا، ومنها:
-    </p>
-
-    <ul>
-      <li>اسمك أو اسم المستخدم،</li>
-      <li>عنوان بريدك الإلكتروني،</li>
-      <li>رقم هاتفك،</li>
-      <li>محتوى رسالتك،</li>
-      <li>المرفقات والمعلومات الأخرى التي ترسلها باختيارك.</li>
-    </ul>
-
-    <p>
-      نستخدم هذه المعلومات لمعالجة استفسارك والرد عليك
-      وإجراء التواصل اللازم.
-    </p>
-
-    <p>
-      يعتمد الأساس القانوني، بحسب طبيعة الاستفسار،
-      على المادة 6 الفقرة 1 (b) من GDPR إذا كان التواصل
-      مرتبطاً بإجراءات تعاقدية أو ما قبل التعاقد، أو
-      على المادة 6 الفقرة 1 (f) إذا كانت المعالجة
-      تستند إلى مصلحتنا المشروعة في الرد على الاستفسارات.
-    </p>
-
-    <p>
-      عند التواصل عبر واتساب، تتم معالجة البيانات أيضاً
-      من قبل واتساب أو الجهة المزودة للخدمة. وقد تشمل
-      البيانات رقم الهاتف ومعلومات الحساب ومحتوى التواصل
-      والبيانات التقنية الوصفية. ولا نملك سيطرة كاملة
-      على عمليات المعالجة التي يقوم بها هذا المزود.
-    </p>
-
-    <p>
-      <a href="https://www.whatsapp.com/legal/privacy-policy"
-         target="_blank" rel="noopener noreferrer">
-        سياسة الخصوصية الخاصة بواتساب
-      </a>.
-    </p>
-
-    <p>
-      إذا كنت لا ترغب في التواصل عبر واتساب، يمكنك
-      مراسلتنا عبر البريد الإلكتروني بدلاً من ذلك.
-    </p>
-  </section>
-
-  <section>
-    <h2>7. التعامل مع المحتوى غير القانوني وإساءة الاستخدام</h2>
-
-    <p>
-      نتوقع من الجميع التعامل باحترام والالتزام بالقوانين
-      على الموقع وفيما يتعلق به.
-    </p>
-
-    <p>لا يُسمح، على وجه الخصوص، بما يلي:</p>
-
-    <ul>
-      <li>التهديد والترهيب والمضايقة،</li>
-      <li>الإهانة والتشهير والإضرار المتعمد بسمعة الآخرين،</li>
-      <li>الابتزاز أو أي تصرفات أخرى مخالفة للقانون،</li>
-      <li>نشر البيانات الشخصية للآخرين دون تصريح،</li>
-      <li>نشر محتوى غير قانوني أو القيام بتصرفات قد تلحق الضرر بالآخرين.</li>
-    </ul>
-
-    <p>
-      عند وجود مؤشرات ملموسة على مخالفة قانونية أو إساءة
-      استخدام، قد نقوم بتوثيق المعلومات والأدلة والاحتفاظ
-      بها بالقدر الضروري لفحص المطالبات القانونية أو
-      الدفاع عنها أو تنفيذها، أو للوفاء بالالتزامات القانونية.
-    </p>
-
-    <p>
-      عندما يكون ذلك مسموحاً أو مطلوباً قانوناً، يمكن
-      إرسال المعلومات إلى الجهات المختصة أو المحاكم
-      أو الجهات الأخرى التي يحق لها الحصول عليها.
-    </p>
-
-    <p>
-      لا يتم الاحتفاظ بالبيانات إلى أجل غير محدود،
-      بل فقط للمدة الضرورية للغرض القانوني المعني
-      أو للوفاء بواجبات الاحتفاظ القانونية.
-    </p>
-
-    <p>
-      حرية التعبير لا تبرر التهديدات أو الإهانات التي
-      يعاقب عليها القانون أو التشهير أو أي انتهاكات
-      قانونية أخرى.
-    </p>
-
-    <p>
-      يعتمد الأساس القانوني، بحسب الحالة، على المادة
-      6 الفقرة 1 (c) من GDPR للالتزامات القانونية،
-      أو المادة 6 الفقرة 1 (f) للمصالح المشروعة المتعلقة
-      بحماية الموقع والأشخاص وممارسة الحقوق القانونية.
-    </p>
-  </section>
-
-  <section>
-    <h2>8. وسائل التواصل الاجتماعي والروابط الخارجية</h2>
-
-    <p>
-      قد يحتوي موقعنا على روابط لمواقع خارجية أو شبكات
-      اجتماعية. عند الضغط على أحد هذه الروابط، فإنك
-      تغادر موقعنا.
-    </p>
-
-    <p>
-      تكون الجهات المشغلة للمواقع الخارجية مسؤولة عن
-      معالجة البيانات الشخصية على مواقعها، وتطبق
-      سياسات الخصوصية الخاصة بها.
-    </p>
-
-    <p>
-      ليس لدينا سيطرة كاملة على كيفية معالجة هذه الجهات
-      للبيانات، ولا نتحمل المسؤولية عن عمليات المعالجة
-      التي تتم بصورة مستقلة لديها.
-    </p>
-
-    <p>
-      وجود رابط عادي لا يعني بالضرورة نقل بياناتك إلى
-      الجهة الخارجية بمجرد فتح موقعنا. لكن الوضع قد
-      يختلف عند استخدام محتوى مدمج أو إضافات خارجية.
-    </p>
-  </section>
-
-  <section>
-    <h2>9. المحتوى الروحاني والمسؤولية الشخصية</h2>
-
-    <p>
-      إن محتوى التاروت والأبراج وتفسير الأحلام وعلم الأرقام
-      وسائر المواضيع الروحانية المنشورة على ELIAS SPIRIT
-      يهدف إلى تقديم معلومات عامة وإلهام وتأمل شخصي.
-    </p>
-
-    <p>
-      لا يمثل هذا المحتوى تنبؤات مضمونة بالمستقبل،
-      ولا يشكل استشارة طبية أو نفسية أو قانونية أو مالية.
-      كما أنه لا يحل محل الاستشارة أو العلاج المهني
-      لدى المختصين المؤهلين.
-    </p>
-
-    <p>
-      ينبغي عدم اتخاذ القرارات الشخصية اعتماداً حصرياً
-      على المحتوى الروحاني. ويبقى كل شخص مسؤولاً عن
-      قراراته وتصرفاته.
-    </p>
-  </section>
-
-  <section>
-    <h2>10. مدة الاحتفاظ بالبيانات وحذفها</h2>
-
-    <p>
-      نحتفظ بالبيانات الشخصية فقط للمدة الضرورية لتحقيق
-      الغرض الذي جُمعت من أجله، أو للمدة التي تفرضها
-      الالتزامات القانونية أو الأسباب القانونية المشروعة.
-    </p>
-
-    <p>
-      تعتمد مدة الاحتفاظ المحددة على نوع البيانات والغرض
-      من معالجتها. فعلى سبيل المثال، يمكن حذف استفسارات
-      التواصل بعد الانتهاء من معالجتها إذا لم توجد حاجة
-      قانونية أخرى للاحتفاظ بها.
-    </p>
-
-    <p>
-      قد تنطبق على السجلات التقنية وملفات تعريف الارتباط
-      والبيانات التي تعالجها WordPress.com أو GitHub Pages
-      أو الجهات الأخرى مدد الاحتفاظ الخاصة بمزود الخدمة المعني.
-    </p>
-
-    <p>
-      إذا كنت ترغب في طلب حذف بياناتك، يمكنك التواصل
-      معنا عبر البريد الإلكتروني:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>.
-    </p>
-  </section>
-
-  <section>
-    <h2>11. أمن البيانات</h2>
-
-    <p>
-      نسعى إلى حماية البيانات الشخصية من الفقدان أو
-      التغيير أو الوصول غير المصرح به أو الإفصاح غير
-      المسموح به، وذلك من خلال اتخاذ تدابير تقنية
-      وتنظيمية مناسبة.
-    </p>
-
-    <p>
-      يتم توفير الموقع الرئيسي عبر WordPress.com وصفحة
-      سياسة الخصوصية هذه عبر GitHub Pages. ولذلك يعتمد
-      أمن كل منصة أيضاً على تدابير الحماية التي يتخذها
-      مزود الخدمة المعني.
-    </p>
-
-    <p>
-      لا يمكن ضمان الأمان الكامل لنقل البيانات عبر الإنترنت.
-      لذلك نرجو عدم إرسال معلومات حساسة أو سرية بشكل غير
-      ضروري عبر وسائل التواصل.
-    </p>
-  </section>
-
-  <section>
-    <h2>12. حقوقك بموجب اللائحة الأوروبية لحماية البيانات GDPR</h2>
-
-    <p>
-      وفقاً للشروط القانونية، تتمتع بالحقوق التالية:
-    </p>
-
-    <ul>
-      <li><strong>حق الاطلاع:</strong> معرفة ما إذا كنا نعالج بياناتك والحصول على معلومات عنها وفق المادة 15.</li>
-      <li><strong>حق التصحيح:</strong> طلب تصحيح البيانات غير الصحيحة وفق المادة 16.</li>
-      <li><strong>حق الحذف:</strong> طلب حذف البيانات ضمن الشروط القانونية وفق المادة 17.</li>
-      <li><strong>حق تقييد المعالجة:</strong> طلب تقييد استخدام البيانات وفق المادة 18.</li>
-      <li><strong>حق الاعتراض:</strong> الاعتراض على المعالجة المستندة إلى المصالح المشروعة لأسباب تتعلق بوضعك الخاص وفق المادة 21.</li>
-      <li><strong>حق نقل البيانات:</strong> طلب نقل البيانات التي قدمتها بنفسك ضمن الشروط القانونية وفق المادة 20.</li>
-      <li><strong>حق سحب الموافقة:</strong> سحب أي موافقة منحتها في أي وقت وبأثر مستقبلي وفق المادة 7 الفقرة 3.</li>
-    </ul>
-
-    <p>لممارسة حقوقك يمكنك مراسلتنا عبر:</p>
-
-    <p>
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a>
-    </p>
-
-    <p>
-      كما يحق لك تقديم شكوى إلى سلطة مختصة بحماية البيانات،
-      ولا سيما السلطة التابعة لمكان إقامتك المعتاد أو مكان
-      عملك أو مكان وقوع المخالفة المزعومة، وفق المادة 77
-      من GDPR.
-    </p>
-
-    <p>
-      تخضع ممارسة هذه الحقوق للشروط والاستثناءات
-      المنصوص عليها في القانون.
-    </p>
-  </section>
-
-  <section>
-    <h2>13. التعديلات على سياسة الخصوصية</h2>
-
-    <p>
-      قد نقوم بتعديل سياسة الخصوصية هذه إذا تغير الموقع
-      أو الوظائف التقنية المستخدمة أو طريقة معالجة البيانات
-      أو المتطلبات القانونية.
-    </p>
-
-    <p>
-      يتم نشر النسخة الحالية على هذا الموقع. ويشير التاريخ
-      الموجود في بداية السياسة إلى تاريخ آخر تحديث لها.
-    </p>
-  </section>
-
-  <section>
-    <h2>14. التواصل بشأن حماية البيانات</h2>
-
-    <p>
-      إذا كانت لديك أسئلة حول معالجة بياناتك الشخصية
-      أو ترغب في ممارسة حقوقك المتعلقة بالخصوصية،
-      يمكنك التواصل معنا:
-    </p>
-
-    <p>
-      <strong>ELIAS SPIRIT – Youssef Fayad</strong><br>
-      البريد الإلكتروني:
-      <a href="mailto:elias@mail.online-impressum.de">
-        elias@mail.online-impressum.de
-      </a><br>
-      واتساب:
-      <a href="https://wa.me/4924141212179">
-        0049 241 41212179
-      </a>
-    </p>
-  </section>
-
+<div id="lang-ar" dir="rtl" hidden>
+<div class="kicker">ELIAS SPIRIT</div>
+<h1>سياسة الخصوصية</h1>
+<p class="stand">تاريخ التحديث: 23 كانون الأول/ديسمبر 2026</p>
+<p class="lead">حماية بياناتك الشخصية مهمة عندي. توضح هذه السياسة بالتفصيل أي بيانات تُعالَج عند زيارة هذا الموقع، ولماذا، ومن يشارك في ذلك، وما هي حقوقك. وهي تصف البنية التقنية الفعلية للموقع ولا تحتوي على عبارات جاهزة عامة.</p>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">المحتويات</h2><ol>
+<li><span class="n">1</span><a href="#ar-verantwortlicher">المسؤول</a></li>
+<li><span class="n">2</span><a href="#ar-kurzfassung">الملخص</a></li>
+<li><span class="n">3</span><a href="#ar-hosting-github">الاستضافة عبر GitHub Pages</a></li>
+<li><span class="n">4</span><a href="#ar-hosting-wordpress">الموقع الرئيسي عبر WordPress.com</a></li>
+<li><span class="n">5</span><a href="#ar-cookies">الكوكيز والتقنيات المشابهة</a></li>
+<li><span class="n">6</span><a href="#ar-berechnungen">الحسابات التفاعلية: مدخلاتك تبقى على جهازك</a></li>
+<li><span class="n">7</span><a href="#ar-kontakt-email">التواصل بالبريد الإلكتروني</a></li>
+<li><span class="n">8</span><a href="#ar-whatsapp">التواصل عبر واتساب</a></li>
+<li><span class="n">9</span><a href="#ar-soziale-netzwerke">شبكات التواصل الاجتماعي والروابط الخارجية</a></li>
+<li><span class="n">10</span><a href="#ar-empfaenger">أطراف الاستلام والنقل إلى دول خارج الاتحاد الأوروبي</a></li>
+<li><span class="n">11</span><a href="#ar-speicherdauer">مدة الاحتفاظ</a></li>
+<li><span class="n">12</span><a href="#ar-datensicherheit">أمن البيانات</a></li>
+<li><span class="n">13</span><a href="#ar-rechte">حقوقك</a></li>
+<li><span class="n">14</span><a href="#ar-keine-automatisierung">لا قرارات آلية</a></li>
+<li><span class="n">15</span><a href="#ar-keine-pflicht">لا إلزام بتقديم البيانات</a></li>
+<li><span class="n">16</span><a href="#ar-kinder">الأطفال والمراهقون</a></li>
+<li><span class="n">17</span><a href="#ar-hinweis-inhalte">ملاحظة حول المحتوى</a></li>
+<li><span class="n">18</span><a href="#ar-aenderungen">تعديلات سياسة الخصوصية</a></li>
+</ol></nav>
+<section id="ar-verantwortlicher"><h2>1. المسؤول</h2><p>المسؤول عن معالجة البيانات الشخصية المتعلقة بهذا الموقع هو:</p>
+<address>
+<strong>ELIAS SPIRIT – يوسف فياض</strong><br>
+c/o Online-Impressum 9753<br>
+Europaring 90<br>
+53757 Sankt Augustin<br>
+ألمانيا<br>
+البريد الإلكتروني: <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a><br>
+الهاتف: ‎+49 177 4642669
+</address>
+<p>البيانات الكاملة للناشر موجودة في <a href="https://mein.online-impressum.de/elias-spirit" target="_blank" rel="noopener">بيان الناشر (Impressum)</a>.</p>
+<p>لا يوجد مسؤول حماية بيانات مؤسسي، لأن الشروط القانونية لذلك غير متوفرة (§ 38 BDSG). وأي سؤال يتعلق بحماية البيانات يجيب عنه المسؤول مباشرة على البريد الإلكتروني المذكور أعلاه.</p>
+</section>
+<section id="ar-kurzfassung"><h2>2. الملخص</h2><p>هذا الموقع عرض معلوماتي مجاني يتناول مواضيع روحية. لا يوجد حساب مستخدم، ولا تسجيل، ولا نشرة بريدية، ولا متجر، ولا أي عمليات دفع.</p>
+<ul>
+<li>نحن لا نشغّل بأنفسنا <strong>أي أدوات تحليل أو إعلان أو تتبع</strong>، ولا ننشئ ملفات تعريف للمستخدمين.</li>
+<li>لا نستخدم <strong>كوكيز تسويقية</strong> ولا <strong>إضافات مواقع التواصل الاجتماعي</strong>.</li>
+<li>العمليات الحسابية التفاعلية على هذا الموقع تعمل <strong>داخل متصفحك فقط</strong>. وما تكتبه لا يُرسل إلينا ولا إلى أي طرف ثالث، ولا يُخزَّن.</li>
+<li>لا تُعالَج بيانات شخصية إلا إذا <strong>تواصلت معنا بمحض إرادتك</strong> (بريد إلكتروني أو واتساب)، إضافة إلى البيانات التقنية التي يعالجها <strong>مزوّد الاستضافة</strong> عند فتح الصفحات (عنوان IP في سجلات الخادم).</li>
+</ul>
+</section>
+<section id="ar-hosting-github"><h2>3. الاستضافة عبر GitHub Pages</h2><p>هذا الموقع والصفحات المرتبطة به تُستضاف عبر <strong>GitHub Pages</strong>. مزوّد الخدمة هو شركة GitHub, Inc.، 88 Colin P. Kelly Jr. Street، سان فرانسيسكو، كاليفورنيا 94107، الولايات المتحدة، وهي شركة تابعة لمجموعة Microsoft.</p>
+<p>وعند فتح أي صفحة تعالج GitHub بيانات وصول تقنية بحكم طبيعة الخدمة، وأهمها:</p>
+<ul>
+<li>عنوان IP للجهاز الذي يفتح الصفحة،</li>
+<li>تاريخ ووقت الوصول،</li>
+<li>الملف أو الرابط المطلوب وحجم البيانات المنقولة،</li>
+<li>الصفحة التي جاء منها الزائر (Referrer)،</li>
+<li>معلومات المتصفح ونظام التشغيل والجهاز،</li>
+<li>رسائل الحالة وسجلات الأخطاء.</li>
+</ul>
+<p>هذه المعالجة ضرورية لتقديم الصفحات وضمان أمن الأنظمة وصدّ الهجمات. والأساس القانوني هو المادة 6 الفقرة 1 الحرف f من اللائحة العامة لحماية البيانات (DSGVO): المصلحة المشروعة في تقديم خدمة آمنة وتعمل بشكل سليم.</p>
+<p>لا نتلقى أي تقييمات شخصية لهذه السجلات، ولا نصل إلى البيانات الخام. أما مدة الاحتفاظ فتحددها GitHub وفق سياساتها ومتطلبات الأمن لديها، ولا تأثير لنا عليها.</p>
+<p>وشركة GitHub معتمدة بموجب إطار حماية البيانات بين الاتحاد الأوروبي والولايات المتحدة (EU-U.S. Data Privacy Framework)، وتستند أيضاً في نقل البيانات إلى الولايات المتحدة إلى البنود التعاقدية النموذجية وفق المادة 46 الفقرة 2 الحرف c من اللائحة. وتوفّر GitHub اتفاقية معالجة بيانات (DPA). لمزيد من المعلومات: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> و<a href="https://github.com/customer-terms/github-data-protection-agreement" target="_blank" rel="noopener">GitHub Data Protection Agreement</a>.</p>
+</section>
+<section id="ar-hosting-wordpress"><h2>4. الموقع الرئيسي عبر WordPress.com</h2><p>الموقع الرئيسي <a href="https://eliasspirit.online" target="_blank" rel="noopener">eliasspirit.online</a> مُستضاف عبر <strong>WordPress.com</strong>. مزوّد الخدمة هو شركة Automattic Inc.، 60 29th Street #343، سان فرانسيسكو، كاليفورنيا 94110، الولايات المتحدة؛ وللمستخدمين في المنطقة الاقتصادية الأوروبية تعمل شركة Aut O’Mattic A8C Ireland Ltd.، Grand Canal Dock، 25 Herbert Pl، دبلن، أيرلندا.</p>
+<p>وعند فتح الموقع الرئيسي تعالج WordPress.com بيانات وصول تقنية، منها عنوان IP ووقت الوصول والصفحات المفتوحة ومعلومات المتصفح والجهاز وإعدادات اللغة وبيانات عن طريقة الاستخدام. وقد تكون وظائف إحصائية من WordPress.com مفعّلة على الموقع، وفي هذه الحالة يُحمَّل بكسل عدّ من <em>pixel.wp.com</em>، وقد تُستخدم كوكيز أو تقنيات مشابهة لأغراض قياس عدد الزيارات وتشغيل الموقع. وإذا كنت مسجّلاً في WordPress.com فقد تُضاف كوكيز خاصة بتسجيل الدخول.</p>
+<p>الأساس القانوني لتقديم الموقع تقنياً وضمان أمنه هو المادة 6 الفقرة 1 الحرف f من اللائحة. أما قياس الزيارات باستخدام الكوكيز فيخضع للمادة 25 الفقرة 1 من قانون حماية البيانات في الخدمات الرقمية الألماني (TDDDG)؛ وحيثما تتطلب هذه المادة موافقة، فلا تتم المعالجة إلا بموافقتك، ويمكنك سحبها في أي وقت.</p>
+<p>وتعالج Automattic هذه البيانات بصفتها معالجاً نيابة عن الموقع، وبصفتها مسؤولة عن أغراضها الخاصة وفق سياساتها: <a href="https://automattic.com/privacy/" target="_blank" rel="noopener">سياسة الخصوصية لدى Automattic</a> و<a href="https://automattic.com/privacy-notice/" target="_blank" rel="noopener">إشعار زوار مواقع WordPress</a>. وتستند Automattic في نقل البيانات إلى الولايات المتحدة إلى البنود التعاقدية النموذجية وفق المادة 46 الفقرة 2 الحرف c من اللائحة.</p>
+<p>ونحن لا نتلقى من WordPress.com سوى معلومات مجمّعة عن الاستخدام، مثل عدد مرات فتح الصفحات، ولا نتلقى ملفات تعريف لأي زائر بعينه.</p>
+</section>
+<section id="ar-cookies"><h2>5. الكوكيز والتقنيات المشابهة</h2><p>هذا الموقع نفسه <strong>لا يستخدم أي كوكيز</strong>، ولا أي تقنية تخزين مشابهة مثل Local Storage أو Session Storage أو البصمة الرقمية أو بكسل العدّ. ولذلك لا يوجد هنا شعار كوكيز: لا شيء تحتاج إلى الموافقة عليه.</p>
+<p>أما الموقع الرئيسي المستضاف على WordPress.com فقد تُستخدم فيه، كما ورد في القسم 4، كوكيز وبكسل عدّ من WordPress.com. ولا تأثير تقنياً لنا على هذه الكوكيز، لأنها تخضع لإعدادات المزوّد ووظائفه.</p>
+<p>ويمكنك في أي وقت عرض الكوكيز في متصفحك أو حجبها أو حذفها. واستخدام هذا الموقع لا يعتمد على ذلك، لأننا لا نحتاج إلى أي كوكيز.</p>
+</section>
+<section id="ar-berechnungen"><h2>6. الحسابات التفاعلية: مدخلاتك تبقى على جهازك</h2><p>يوجد على هذا الموقع أدوات تحسب نتائج رمزية من البيانات التي تدخلها، مثل رسم طلسم شخصي، أو حسابات الأسماء والأرقام، أو تحديد البرج. ولهذا يمكنك إدخال البيانات التالية:</p>
+<ul>
+<li>اسمك أو اسمك الأول،</li>
+<li>الاسم الأول لأمك وأبيك،</li>
+<li>تاريخ ميلادك،</li>
+<li>اختيارياً اسم وتاريخ ميلاد شخص آخر، إذا كنت تعرف هذه البيانات.</li>
+</ul>
+<p><strong>هذه البيانات تُعالَج داخل متصفحك فقط بلغة JavaScript.</strong> ولا تُرسل إلى أي خادم، لا إلينا ولا إلى طرف ثالث. ولا يوجد أي تخزين أو تسجيل أو تحليل من جانبنا. نحن لا نعرف ما تكتبه ولا يمكننا تتبعه. وعند إعادة تحميل الصفحة أو إغلاقها تُحذف المدخلات.</p>
+<p>ولا تُستخدم في هذه العملية أي كوكيز ولا أي تقنية تخزين وفق المادة 25 من قانون TDDDG. وبما أن البيانات لا تغادر جهازك، فلا يوجد نقل لها إلينا.</p>
+<p>وإذا أدخلت بيانات تخص شخصاً آخر، فأنت المسؤول عن كونك مخوّلاً بذلك وعن احترام مصالحه. والرجاء عدم إدخال بيانات لا يحق لك مشاركتها.</p>
+</section>
+<section id="ar-kontakt-email"><h2>7. التواصل بالبريد الإلكتروني</h2><p>إذا راسلتنا بالبريد الإلكتروني، فإننا نعالج عنوان بريدك الإلكتروني، والاسم الذي تذكره، ومحتوى رسالتك مع أي مرفقات، من أجل الإجابة على طلبك.</p>
+<p>والأساس القانوني هو المادة 6 الفقرة 1 الحرف b من اللائحة إذا كان طلبك يتعلق بخدمة معروضة أو بالتمهيد لها، وإلا فالمادة 6 الفقرة 1 الحرف f (المصلحة المشروعة في الرد على الطلبات).</p>
+<p>ونحذف البيانات بعد الانتهاء من معالجة الطلب نهائياً، ما لم توجد التزامات قانونية بالاحتفاظ بها. وقد تنشأ هذه الالتزامات خصوصاً من أحكام القانون التجاري والضريبي؛ وفي هذه الحالة تُحفظ البيانات حتى انتهاء المدة ثم تُحذف.</p>
+<p>وتُخزَّن الرسائل لدى مزوّد البريد الإلكتروني الذي نستخدمه. ولا تُسلَّم إلى أطراف ثالثة إلا إذا ألزمنا القانون بذلك أو وافقت أنت صراحةً. وننبه إلى أن البريد الإلكتروني غير مشفّر من طرف إلى طرف.</p>
+</section>
+<section id="ar-whatsapp"><h2>8. التواصل عبر واتساب</h2><p>يوجد على الموقع رابط إلى واتساب (wa.me). وهو مجرد رابط عادي، وليس إضافة مدمجة ولا سكربتاً. ولا تنتقل إلا عندما تضغط على الرابط بنفسك؛ عندها تُغادر موقعنا ويُفتح تطبيق واتساب.</p>
+<p>ومزوّد الخدمة هو شركة WhatsApp Ireland Ltd.، 4 Grand Canal Square، دبلن 2، أيرلندا، وهي شركة تابعة لمجموعة Meta. وإذا راسلتنا عبر واتساب، فإننا نتلقى رقم هاتفك واسم ملفك الشخصي ومحتوى الرسالة مع أي ملفات ترسلها. ونعالج هذه البيانات للرد على طلبك؛ والأساس القانوني هو المادة 6 الفقرة 1 الحرف b أو الحرف f من اللائحة. ويتم الحذف كما في طلبات البريد الإلكتروني بعد انتهاء المعالجة، ما لم توجد التزامات قانونية بالاحتفاظ.</p>
+<p>أما استخدام واتساب والمعالجة التي تجري فيه، فالمسؤول عنها هو واتساب أو Meta بصفتهما مسؤولين مستقلين. وقد تُنقل في إطارها بيانات إلى دول خارج الاتحاد الأوروبي، خصوصاً الولايات المتحدة. ولا تأثير لنا على هذه المعالجة؛ والرجاء قراءة سياسة الخصوصية لدى واتساب: <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">WhatsApp Datenschutzrichtlinie</a>.</p>
+<p>والرجاء عدم إرسال بيانات حساسة للغاية عبر واتساب، مثل البيانات الصحية أو بيانات المعتقدات السياسية أو الدينية أو الفكرية.</p>
+</section>
+<section id="ar-soziale-netzwerke"><h2>9. شبكات التواصل الاجتماعي والروابط الخارجية</h2><p>يحتوي الموقع على روابط لمواقع خارجية، مثل واتساب أو WordPress أو GitHub أو صفحات على شبكات التواصل الاجتماعي. وهي روابط نصية وصورية عادية. <strong>ولا توجد إضافات مدمجة ولا فيديوهات مضمّنة ولا إطارات iFrame</strong> من طرف ثالث. وطالما لا تضغط على الرابط، فلا تُنقل أي بيانات إلى المزوّد المعني.</p>
+<p>وعند الضغط على الرابط فقط يُفتح اتصال بخادم المزوّد، فيتلقى المزوّد عندها عنوان IP الخاص بك وقد يضع كوكيز. والمسؤول عن المعالجة بعد خروجك من موقعنا هو المزوّد المعني، وتنطبق سياساته الخاصة بحماية البيانات.</p>
+</section>
+<section id="ar-empfaenger"><h2>10. أطراف الاستلام والنقل إلى دول خارج الاتحاد الأوروبي</h2><p>أطراف استلام البيانات الشخصية هي فقط:</p>
+<ul>
+<li><strong>GitHub, Inc. (الولايات المتحدة)</strong> بصفتها مزوّد استضافة هذا الموقع،</li>
+<li><strong>Automattic Inc. أو Aut O’Mattic A8C Ireland Ltd.</strong> بصفتها مزوّد WordPress.com للموقع الرئيسي،</li>
+<li><strong>مزوّد البريد الإلكتروني</strong> الذي نستخدمه للرسائل الواردة،</li>
+<li><strong>WhatsApp Ireland Ltd. أو Meta</strong> فقط إذا تواصلت معنا عبر واتساب.</li>
+</ul>
+<p>ولا يوجد أي تسليم للبيانات لأغراض إعلانية أو تحليلية. ولا يتم التسليم إلا إذا ألزمنا القانون بذلك أو وافقت أنت صراحةً.</p>
+<p>ولدى GitHub وAutomattic تُعالج البيانات في الولايات المتحدة، ويتم النقل استناداً إلى البنود التعاقدية النموذجية وفق المادة 46 الفقرة 2 الحرف c من اللائحة؛ كما أن GitHub معتمدة إضافةً بموجب إطار حماية البيانات بين الاتحاد الأوروبي والولايات المتحدة. أما واتساب فيخضع النقل فيه لضمانات المزوّد.</p>
+</section>
+<section id="ar-speicherdauer"><h2>11. مدة الاحتفاظ</h2><p>نحن لا نخزّن أي بيانات استخدام ولا نُنشئ أي حسابات مستخدمين. وبناءً على ذلك:</p>
+<ul>
+<li><strong>الحسابات على الموقع:</strong> لا تخزين، لا عندك ولا عندنا؛ والمدخلات موجودة فقط ما دامت الصفحة مفتوحة.</li>
+<li><strong>طلبات التواصل بالبريد أو واتساب:</strong> تُحفظ حتى انتهاء المعالجة، ثم تُحذف ما لم توجد مدد احتفاظ قانونية.</li>
+<li><strong>سجلات الخادم لدى الاستضافة:</strong> تحدد GitHub أو Automattic مدة الاحتفاظ وفق متطلبات الأمن والتشغيل الخاصة بها؛ ولا تأثير لنا عليها ولا نصل إلى البيانات الخام.</li>
+</ul>
+</section>
+<section id="ar-datensicherheit"><h2>12. أمن البيانات</h2><p>يُقدَّم هذا الموقع حصراً عبر اتصال مشفّر وفق المعايير التقنية الحديثة (HTTPS/TLS)، ولا يتوفر اتصال غير مشفّر. وبما أننا لا نخزّن بيانات شخصية في قاعدة بيانات خاصة بنا ولا نُدير حسابات مستخدمين، فلا توجد لدينا مجموعة بيانات مستخدمين تحتاج إلى حماية.</p>
+<p>وننبّه إلى أن نقل البيانات عبر الإنترنت قد ينطوي على ثغرات أمنية خارج نطاق تأثيرنا، خصوصاً عند استخدام البريد الإلكتروني وتطبيقات المراسلة.</p>
+</section>
+<section id="ar-rechte"><h2>13. حقوقك</h2><p>لك بموجب اللائحة العامة لحماية البيانات الحقوق التالية:</p>
+<ul>
+<li><strong>الحق في الوصول</strong> إلى البيانات التي تُعالج عنك (المادة 15)،</li>
+<li><strong>الحق في التصحيح</strong> للبيانات غير الصحيحة (المادة 16)،</li>
+<li><strong>الحق في الحذف</strong> (المادة 17)،</li>
+<li><strong>الحق في تقييد المعالجة</strong> (المادة 18)،</li>
+<li><strong>الحق في نقل البيانات</strong> (المادة 20)،</li>
+<li><strong>الحق في الاعتراض</strong> على المعالجة القائمة على المادة 6 الفقرة 1 الحرف f (المادة 21)،</li>
+<li><strong>سحب الموافقة</strong> بأثر مستقبلي (المادة 7 الفقرة 3).</li>
+</ul>
+<p>ويكفي لإعمال هذه الحقوق إرسال رسالة إلى <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a>. ونجيب دون تأخير، وفي العادة خلال شهر من الاستلام.</p>
+<p>ولك أيضاً الحق في تقديم شكوى إلى هيئة رقابة مختصة بحماية البيانات (المادة 77). والهيئة المختصة بالمسؤول هي:</p>
+<address>
+<strong>المفوضة الحكومية لحماية البيانات وحرية المعلومات في ولاية شمال الراين-وستفاليا (LDI NRW)</strong><br>
+Kavalleriestraße 2–4<br>
+40213 Düsseldorf<br>
+ص.ب. 20 04 44، 40102 Düsseldorf<br>
+الهاتف: ‎+49 211 38424-0<br>
+البريد: <a href="mailto:poststelle@ldi.nrw.de">poststelle@ldi.nrw.de</a><br>
+<a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a>
+</address>
+<p>ويمكنك أيضاً التوجه إلى هيئة الرقابة في مكان إقامتك المعتاد أو مكان عملك.</p>
+</section>
+<section id="ar-keine-automatisierung"><h2>14. لا قرارات آلية</h2><p>لا يوجد أي قرار آلي ولا أي تنميط بالمعنى المقصود في المادة 22 من اللائحة. ونتائج الحسابات على هذا الموقع هي مخرجات رمزية تُنشأ بطلب منك، وليس لها أي أثر قانوني ولا تؤثر في أي قرارات تخصك.</p>
+</section>
+<section id="ar-keine-pflicht"><h2>15. لا إلزام بتقديم البيانات</h2><p>لست ملزماً بتقديم أي بيانات شخصية لنا. فاستخدام الموقع ممكن دون أي إدخال، والحسابات تعمل كاملة دون نقل بيانات. ولا يترتب أي ضرر إذا لم تقدّم بيانات، بل لا تُنشأ أي بيانات أساساً ما لم تتواصل معنا.</p>
+</section>
+<section id="ar-kinder"><h2>16. الأطفال والمراهقون</h2><p>هذا العرض موجّه للبالغين وليس للأطفال. ولا نطلب عن علم أي بيانات شخصية من أطفال دون 16 سنة، ولا نعالجها عن علم. وإذا علمت أن طفلاً أرسل إلينا بيانات، يكفي إبلاغنا على العنوان المذكور أعلاه وسنحذفها.</p>
+</section>
+<section id="ar-hinweis-inhalte"><h2>17. ملاحظة حول المحتوى</h2><p>محتوى هذا الموقع هو إلهام روحي وتفسيرات رمزية وتسلية. وهو لا يُغني عن استشارة طبية أو نفسية أو قانونية أو مالية، ولا يتضمن أي وعد بالشفاء. ونتائج الحسابات تُفهم فهماً رمزياً وليست تنبؤاً بأحداث مستقبلية. والقرارات تتخذها أنت على مسؤوليتك.</p>
+</section>
+<section id="ar-aenderungen"><h2>18. تعديلات سياسة الخصوصية</h2><p>تاريخ تحديث سياسة الخصوصية هذه هو 23 كانون الأول/ديسمبر 2026. وسنعدّلها إذا تغيّرت معالجة البيانات الشخصية، مثلاً عند إضافة وظائف جديدة. وتنطبق النسخة المنشورة على هذه الصفحة في كل حين.</p>
+<p>لأي سؤال يتعلق بحماية البيانات يمكنك مراسلتنا على <a href="mailto:elias@mail.online-impressum.de">elias@mail.online-impressum.de</a>.</p>
+</section>
 </div>
-
 </main>
-
 <footer>
-  <p>✦ ELIAS SPIRIT ✦</p>
-  <p>🇱🇧</p>
-
-  <p>
-    Möge dein Weg von Licht begleitet sein,
-    dein Herz seinen Frieden finden und jeder
-    neue Morgen dir Hoffnung schenken.
-  </p>
-
-  <p class="arabic" lang="ar">
-    ينعاد عليك النور بكل خطوة، ويرتاح قلبك بالسلام،
-    ويكون كل صباح جديد مليان أمل.
-  </p>
-
-  <p class="small">© ELIAS SPIRIT</p>
+ <p><strong>ELIAS SPIRIT</strong></p>
+ <p>ELIAS SPIRIT – spirituelle Inhalte, kostenlos.</p>
+ <p>Diese Erklärung gilt für eliasspirit.online, für diese Datenschutzseite und für die damit verbundenen Unterseiten.</p>
+ <nav aria-label="Footer"><a href="https://eliasspirit.online">eliasspirit.online</a><a href="https://mein.online-impressum.de/elias-spirit">Impressum</a></nav>
+ <p style="margin-top:16px;font-size:12px">© 2026 ELIAS SPIRIT · Stand: 23. Dezember 2026</p>
 </footer>
-
 <script>
-function setLanguage(language) {
-  const german = document.getElementById("german");
-  const arabic = document.getElementById("arabic");
-
-  if (language === "ar") {
-    german.hidden = true;
-    arabic.hidden = false;
-
-    document.documentElement.lang = "ar";
-    document.documentElement.dir = "rtl";
-    document.title = "سياسة الخصوصية | ELIAS SPIRIT";
-  } else {
-    arabic.hidden = true;
-    german.hidden = false;
-
-    document.documentElement.lang = "de";
-    document.documentElement.dir = "ltr";
-    document.title = "Datenschutz | ELIAS SPIRIT";
-  }
-}
+(function(){
+ var de=document.getElementById('lang-de'),ar=document.getElementById('lang-ar');
+ var bde=document.getElementById('btn-de'),bar=document.getElementById('btn-ar');
+ function show(l,scroll){
+   var isAr=(l==='ar');
+   de.hidden=isAr; ar.hidden=!isAr;
+   bde.setAttribute('aria-pressed',String(!isAr));
+   bar.setAttribute('aria-pressed',String(isAr));
+   document.documentElement.lang=isAr?'ar':'de';
+   document.documentElement.dir=isAr?'rtl':'ltr';
+   try{history.replaceState(null,'',isAr?'#ar':'#de');}catch(e){}
+   if(scroll){window.scrollTo({top:0,behavior:'auto'});}
+ }
+ bde.onclick=function(){show('de',true);};
+ bar.onclick=function(){show('ar',true);};
+ if(location.hash==='#ar'){show('ar',false);}else{show('de',false);}
+})();
 </script>
-
 </body>
 </html>
